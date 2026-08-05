@@ -22,6 +22,9 @@
   <meta name="theme-color" content="#2563eb" />
 
   <link rel="canonical" href="https://pacifiquefashaho.github.io/project-sales-dashboard.html" />
+  <link rel="alternate" hreflang="en" href="https://pacifiquefashaho.github.io/project-sales-dashboard.html" />
+  <link rel="alternate" hreflang="fr" href="https://pacifiquefashaho.github.io/fr/project-sales-dashboard.html" />
+  <link rel="alternate" hreflang="x-default" href="https://pacifiquefashaho.github.io/project-sales-dashboard.html" />
 
   <!-- Icons -->
   <link rel="icon" href="assets/images/ui/favicon.ico" />
@@ -93,6 +96,7 @@
       "KPI reporting",
       "data visualization"
     ],
+    "inLanguage": "en",
     "isPartOf": {
       "@type": "WebSite",
       "name": "Pacifique Fashaho Portfolio",
@@ -117,22 +121,28 @@
   </button>
 
   <!-- Header -->
-  <header class="topbar">
+  <header class="topbar has-compact-nav">
     <div class="wrap">
       <a class="brand" href="index.html" aria-label="Go to Pacifique Fashaho homepage">
         <span class="dot" aria-hidden="true"></span>
         <span>Pacifique Fashaho</span>
       </a>
 
-      <nav aria-label="Primary navigation">
-        <a href="index.html">Home</a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-controls="primaryNavigation" aria-expanded="false" aria-label="Open navigation menu"><span class="nav-toggle-icon" aria-hidden="true"><span></span><span></span><span></span></span><span class="nav-toggle-text">Menu</span></button>
+
+      <nav id="primaryNavigation" aria-label="Primary navigation">
         <a href="index.html#skills">Skills</a>
+        <a href="index.html#experience">Experience</a>
         <a class="active" href="projects.html" aria-current="page">Projects</a>
         <a href="certifications.html">Certifications</a>
-        <a href="index.html#experience">Experience</a>
         <a href="index.html#services">Services</a>
-        <a href="index.html#contact">Contact</a>
+        <a class="nav-primary-action" href="index.html#contact">Contact Me <span aria-hidden="true">&rarr;</span></a>
       </nav>
+
+      <div class="language-switcher" aria-label="Language selection">
+        <a href="project-sales-dashboard.html" lang="en" hreflang="en" aria-current="page">EN</a><span class="language-switcher-separator" aria-hidden="true">/</span>
+        <a href="fr/project-sales-dashboard.html" lang="fr" hreflang="fr">FR</a>
+      </div>
 
       <button
         class="theme-toggle"
@@ -704,6 +714,12 @@
       </div>
     </section>
   </main>
+
+  <footer class="site-footer"><div class="wrap">
+    <div class="site-footer__lead"><div><a class="site-footer__brand" href="index.html" aria-label="Pacifique Fashaho homepage"><span class="dot" aria-hidden="true"></span><span><strong>Pacifique Fashaho</strong><small>IT Support Technician</small></span></a><p class="site-footer__summary">Based in Goma, DR Congo and open to IT Support employment, internships, and practical remote or on-site opportunities.</p></div><div class="site-footer__actions" aria-label="Recruiter actions"><a class="btn primary" href="index.html#contact">Contact Pacifique</a><a class="btn" href="Pacifique_Fashaho_CV.pdf" target="_blank" rel="noreferrer noopener">View Resume</a></div></div>
+    <div class="site-footer__links"><nav aria-labelledby="footer-portfolio-title"><h2 id="footer-portfolio-title">Portfolio</h2><ul><li><a href="index.html">Home</a></li><li><a href="projects.html">Projects</a></li><li><a href="certifications.html">Certifications</a></li><li><a href="index.html#experience">Experience</a></li></ul></nav><nav aria-labelledby="footer-professional-title"><h2 id="footer-professional-title">Professional</h2><ul><li><a href="mailto:pacifiquefashaho04@gmail.com">Email</a></li><li><a href="https://www.linkedin.com/in/pacifique-fashaho-8ab656388" target="_blank" rel="noreferrer noopener">LinkedIn <span aria-hidden="true">&nearr;</span></a></li><li><a href="https://github.com/PacifiqueFashaho" target="_blank" rel="noreferrer noopener">GitHub <span aria-hidden="true">&nearr;</span></a></li></ul></nav></div>
+    <div class="site-footer__bottom"><span>&copy; <span data-current-year>2026</span> Pacifique Fashaho</span><a class="site-footer__back" href="#main-content">Back to page start <span aria-hidden="true">&uarr;</span></a></div>
+  </div></footer>
 
   <!-- JavaScript -->
   <script src="assets/js/main.js" defer></script>
