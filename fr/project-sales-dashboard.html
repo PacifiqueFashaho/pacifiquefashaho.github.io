@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Étude de cas du tableau de bord des performances commerciales | Pacifique Fashaho</title>
+
+  <meta
+    name="description"
+    content="Practical Excel dashboard case study showing sales KPIs, trends, reporting structure, dashboard design, and clear performance insights."
+  />
+
+  <meta
+    name="keywords"
+    content="Pacifique Fashaho, Sales Dashboard, Excel Dashboard, Data Analytics, KPI Dashboard, Reporting, Data Visualization, GitHub, Portfolio Project"
+  />
+
+  <meta name="author" content="Pacifique Fashaho" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#2563eb" />
+
+  <link rel="canonical" href="https://pacifiquefashaho.github.io/fr/project-sales-dashboard.html" />
+  <link rel="alternate" hreflang="en" href="https://pacifiquefashaho.github.io/project-sales-dashboard.html" />
+  <link rel="alternate" hreflang="fr" href="https://pacifiquefashaho.github.io/fr/project-sales-dashboard.html" />
+  <link rel="alternate" hreflang="x-default" href="https://pacifiquefashaho.github.io/project-sales-dashboard.html" />
+
+
+
+  <!-- Icons -->
+  <link rel="icon" href="../assets/images/ui/favicon.ico" />
+  <link rel="apple-touch-icon" href="../assets/images/ui/apple-touch-icon.png" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <link rel="stylesheet" href="../assets/css/pages.css" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Étude de cas du tableau de bord des performances commerciales | Pacifique Fashaho" />
+  <meta
+    property="og:description"
+    content="Practical Excel dashboard case study showing sales KPIs, trends, reporting structure, dashboard design, and clear performance insights."
+  />
+  <meta property="og:image" content="https://pacifiquefashaho.github.io/assets/images/projects/sales-dashboard-preview.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1600" />
+  <meta property="og:image:height" content="759" />
+  <meta property="og:image:alt" content="Aperçu du tableau de bord des performances des ventes" />
+  <meta property="og:url" content="https://pacifiquefashaho.github.io/fr/project-sales-dashboard.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Pacifique Fashaho Portfolio" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:locale:alternate" content="en_US" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Étude de cas du tableau de bord des performances commerciales | Pacifique Fashaho" />
+  <meta
+    name="twitter:description"
+    content="Practical Excel dashboard case study showing sales KPIs, trends, reporting structure, dashboard design, and clear performance insights."
+  />
+  <meta name="twitter:image" content="https://pacifiquefashaho.github.io/assets/images/projects/sales-dashboard-preview.jpg" />
+  <meta name="twitter:image:alt" content="Aperçu du tableau de bord des performances des ventes" />
+
+  <!-- Prevent theme flash -->
+  <script>
+    (function () {
+      document.documentElement.classList.add("js");
+
+      try {
+        var savedTheme = localStorage.getItem("portfolio-theme");
+
+        if (savedTheme) {
+          document.documentElement.dataset.theme = savedTheme;
+        }
+      } catch (error) {}
+    })();
+  </script>
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CreativeWork",
+    "name": "Sales Performance Dashboard",
+    "url": "https://pacifiquefashaho.github.io/fr/project-sales-dashboard.html",
+    "image": "https://pacifiquefashaho.github.io/assets/images/projects/sales-dashboard-preview.jpg",
+    "description": "Practical Excel dashboard case study showing sales KPIs, trends, reporting structure, dashboard design, and clear performance insights.",
+    "creator": {
+      "@type": "Person",
+      "name": "Pacifique Fashaho",
+      "url": "https://pacifiquefashaho.github.io/"
+    },
+    "keywords": [
+      "Excel dashboard",
+      "sales dashboard",
+      "data analytics",
+      "KPI reporting",
+      "data visualization"
+    ],
+    "inLanguage": "fr",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "Pacifique Fashaho Portfolio",
+      "url": "https://pacifiquefashaho.github.io/"
+    }
+  }
+  </script>
+</head>
+
+<body class="case-study-page">
+  <!-- Loader -->
+  <div id="loader" aria-hidden="true" hidden>
+    <div class="spinner"></div>
+  </div>
+
+  <a href="#main-content" class="skip-link">Aller au contenu</a>
+
+  <div class="progress-bar" id="progressBar" aria-hidden="true"></div>
+
+  <button id="toTop" type="button" aria-label="Retour en haut" hidden>
+    ↑ Haut
+  </button>
+
+  <!-- Header -->
+  <header class="topbar has-compact-nav">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="Accéder à la page d&#x27;accueil de Pacifique Fashaho">
+        <span class="dot" aria-hidden="true"></span>
+        <span>Pacifique Fashaho</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-controls="primaryNavigation" aria-expanded="false" aria-label="Ouvrir le menu de navigation"><span class="nav-toggle-icon" aria-hidden="true"><span></span><span></span><span></span></span><span class="nav-toggle-text">Menu</span></button>
+
+      <nav id="primaryNavigation" aria-label="Navigation principale">
+        <a href="index.html#skills">Compétences</a>
+        <a href="index.html#experience">Expérience</a>
+        <a class="active" href="projects.html" aria-current="page">Projets</a>
+        <a href="certifications.html">Certifications</a>
+        <a href="index.html#services">Services</a>
+        <a class="nav-primary-action" href="index.html#contact">Me contacter <span aria-hidden="true">&rarr;</span></a>
+      </nav>
+
+      <div class="language-switcher" aria-label="Sélection de la langue">
+        <a href="../project-sales-dashboard.html" lang="en" hreflang="en">EN</a><span class="language-switcher-separator" aria-hidden="true">/</span>
+        <a href="project-sales-dashboard.html" lang="fr" hreflang="fr" aria-current="page">FR</a>
+      </div>
+
+      <button
+        class="theme-toggle"
+        id="themeToggle"
+        type="button"
+        aria-label="Passer en mode sombre"
+        aria-pressed="false"
+      >
+        <span class="theme-toggle-icon" aria-hidden="true">☾</span>
+        <span class="theme-toggle-text">Thème</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content" class="wrap">
+    <!-- Project Hero -->
+    <section class="card reveal" aria-labelledby="case-study-title">
+      <div class="section-head">
+        <div>
+          <p class="small">Étude de cas sur l'analyse de données</p>
+
+          <h1 class="title" id="case-study-title">
+            Tableau de bord des performances commerciales
+          </h1>
+
+          <p class="summary">
+            Un projet de tableau de bord Excel pratique conçu pour résumer les performances des ventes, mettre en évidence les indicateurs clés et faciliter la révision, l'explication et le partage des informations commerciales.
+          </p>
+        </div>
+
+        <div class="btns">
+          <a
+            class="btn primary"
+            href="https://github.com/PacifiqueFashaho/sales-performance-dashboard"
+            target="_blank"
+            rel="noreferrer noopener"
+          >
+            💻 Voir le dépôt
+          </a>
+
+          <a class="btn" href="projects.html">
+            ← Retour aux projets
+          </a>
+        </div>
+      </div>
+
+      <div class="stats" aria-label="Résumé du projet de tableau de bord des ventes">
+        <div class="stat">
+          <span class="stat-num" data-target="1">0</span>
+          <span class="label">Classeur de tableau de bord</span>
+        </div>
+
+        <div class="stat">
+          <span class="stat-num" data-target="4">0</span>
+          <span class="label">Principales étapes du projet</span>
+        </div>
+
+        <div class="stat">
+          <span class="stat-num" data-target="3">0</span>
+          <span class="label">Livrables publiés</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dashboard Preview -->
+    <section class="card reveal" style="margin-top:16px;" aria-labelledby="dashboard-preview-title">
+      <div class="section-head">
+        <div>
+          <h2 id="dashboard-preview-title">Aperçu du tableau de bord</h2>
+          <span class="small">Aperçu visuel du tableau de bord commercial</span>
+        </div>
+
+        <a
+          class="btn"
+          href="https://github.com/PacifiqueFashaho/sales-performance-dashboard/blob/main/Sales_Dashboard.pdf"
+          target="_blank"
+          rel="noreferrer noopener"
+        >
+          Ouvrir le PDF du tableau de bord
+        </a>
+      </div>
+
+      <div class="project-preview case-study-preview">
+        <img
+          src="../assets/images/projects/sales-dashboard-preview.jpg"
+          alt="Image d&#x27;aperçu du tableau de bord des performances des ventes montrant les KPI et les graphiques des ventes"
+          width="1400"
+          height="900"
+          loading="eager"
+          decoding="async"
+        />
+      </div>
+    </section>
+
+    <!-- Project Overview -->
+    <section class="card reveal" style="margin-top:16px;" aria-labelledby="overview-title">
+      <div class="section-head">
+        <div>
+          <h2 id="overview-title">Aperçu du projet</h2>
+          <span class="small">Ce que le projet a été conçu pour résoudre</span>
+        </div>
+      </div>
+
+      <div class="project-brief">
+        <div>
+          <span class="project-label">Problème</span>
+          <p>
+            Les informations sur les ventes peuvent devenir difficiles à examiner lorsqu'elles sont stockées uniquement dans les lignes brutes d'une feuille de calcul. Les décideurs ont besoin d’un moyen simple de comprendre les performances sans effectuer de recherche manuelle dans les données.
+          </p>
+        </div>
+
+        <div>
+          <span class="project-label">Objectif</span>
+          <p>
+            Créer un tableau de bord Excel clair qui résume les indicateurs de vente importants et présente les informations sur les performances dans un format lisible et adapté à la prise de décision.
+          </p>
+        </div>
+
+        <div>
+          <span class="project-label">Public cible</span>
+          <p>
+            Propriétaires de petites entreprises, gestionnaires, équipes commerciales ou personnel opérationnel qui ont besoin d'une vue rapide des performances commerciales.
+          </p>
+        </div>
+
+        <div>
+          <span class="project-label">Livrable</span>
+          <p>
+            Un tableau de bord PDF publié, un classeur source Excel et un référentiel GitHub contenant les fichiers du projet.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tools Used -->
+    <section class="card reveal" style="margin-top:16px;" aria-labelledby="tools-title">
+      <div class="section-head">
+        <div>
+          <h2 id="tools-title">Outils utilisés</h2>
+          <span class="small">Principaux outils et compétences appliqués dans ce projet</span>
+        </div>
+      </div>
+
+      <div class="skills-grid">
+        <article class="skill-card">
+          <div class="skill-top">
+            <div class="skill-ico" aria-hidden="true">📊</div>
+            <div>
+              <strong>Microsoft Excel</strong>
+              <div class="small">Structure du classeur, formules, graphiques et disposition du tableau de bord</div>
+            </div>
+          </div>
+
+          <p class="small">
+            Excel a été utilisé pour organiser les données, préparer des mesures et créer une présentation de tableau de bord adaptée au reporting.
+          </p>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-top">
+            <div class="skill-ico" aria-hidden="true">📈</div>
+            <div>
+              <strong>Graphiques et cartes KPI</strong>
+              <div class="small">Indicateurs de performance visuels</div>
+            </div>
+          </div>
+
+          <p class="small">
+            Des graphiques et des cartes KPI ont été utilisés pour faciliter la numérisation et la compréhension des informations importantes.
+          </p>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-top">
+            <div class="skill-ico" aria-hidden="true">🧹</div>
+            <div>
+              <strong>Préparation des données</strong>
+              <div class="small">Nettoyage, structuration et contrôle</div>
+            </div>
+          </div>
+
+          <p class="small">
+            La structure du classeur a été préparée pour prendre en charge des rapports plus clairs et une interprétation plus facile des tableaux de bord.
+          </p>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-top">
+            <div class="skill-ico" aria-hidden="true">💻</div>
+            <div>
+              <strong>GitHub</strong>
+              <div class="small">Public cibleation de projets et partage de fichiers</div>
+            </div>
+          </div>
+
+          <p class="small">
+            GitHub a été utilisé pour publier les fichiers du projet et rendre le tableau de bord accessible pour examen.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section class="card reveal" style="margin-top:16px;" aria-labelledby="process-title">
+      <div class="section-head">
+        <div>
+          <h2 id="process-title">Traiter</h2>
+          <span class="small">Comment le projet de tableau de bord a été construit</span>
+        </div>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-item">
+          <details class="timeline-card" open>
+            <summary>
+              <span class="timeline-marker" aria-hidden="true"></span>
+
+              <span class="logo-box">
+                <span aria-hidden="true">1</span>
+              </span>
+
+              <span class="timeline-head">
+                <strong>Comprendre le besoin de reporting</strong>
+                <span class="small">Identifier les informations qui doivent être consultées rapidement</span>
+              </span>
+            </summary>
+
+            <ul>
+              <li>Définition de l'objectif du tableau de bord.</li>
+              <li>Objectif : transformer les informations brutes sur les ventes en vues de rapports utiles.</li>
+              <li>Prise en compte des informations qu’un utilisateur professionnel doit comprendre rapidement.</li>
+            </ul>
+          </details>
+        </article>
+
+        <article class="timeline-item">
+          <details class="timeline-card">
+            <summary>
+              <span class="timeline-marker" aria-hidden="true"></span>
+
+              <span class="logo-box">
+                <span aria-hidden="true">2</span>
+              </span>
+
+              <span class="timeline-head">
+                <strong>Préparer et structurer le classeur</strong>
+                <span class="small">Organiser la feuille de calcul pour le reporting</span>
+              </span>
+            </summary>
+
+            <ul>
+              <li>Structure du classeur pour séparer les informations brutes de la sortie du tableau de bord.</li>
+              <li>Préparé la vue des données nécessaire pour les résumés et les graphiques.</li>
+              <li>Vérifié que la présentation du tableau de bord restait compréhensible et facile à suivre.</li>
+            </ul>
+          </details>
+        </article>
+
+        <article class="timeline-item">
+          <details class="timeline-card">
+            <summary>
+              <span class="timeline-marker" aria-hidden="true"></span>
+
+              <span class="logo-box">
+                <span aria-hidden="true">3</span>
+              </span>
+
+              <span class="timeline-head">
+                <strong>Concevoir le tableau de bord</strong>
+                <span class="small">Créer des cartes KPI, des visuels et une présentation des rapports</span>
+              </span>
+            </summary>
+
+            <ul>
+              <li>Conception d'une présentation visuelle pour des performances de lecture rapides.</li>
+              <li>Éléments de tableau de bord utilisés tels que des graphiques et des résumés de style KPI.</li>
+              <li>Axé sur la clarté, l’espacement et la structure des rapports lisible.</li>
+            </ul>
+          </details>
+        </article>
+
+        <article class="timeline-item">
+          <details class="timeline-card">
+            <summary>
+              <span class="timeline-marker" aria-hidden="true"></span>
+
+              <span class="logo-box">
+                <span aria-hidden="true">4</span>
+              </span>
+
+              <span class="timeline-head">
+                <strong>Publier et documenter le projet</strong>
+                <span class="small">Rendre le travail accessible via GitHub</span>
+              </span>
+            </summary>
+
+            <ul>
+              <li>Public cibleation du PDF du tableau de bord pour une visualisation rapide.</li>
+              <li>Public cibleation du classeur Excel pour révision et téléchargement.</li>
+              <li>Ajout de liens de référentiel afin que les visiteurs puissent accéder aux fichiers du projet.</li>
+            </ul>
+          </details>
+        </article>
+      </div>
+    </section>
+
+    <!-- Dashboard Elements -->
+    <section class="card reveal" style="margin-top:16px;" aria-labelledby="dashboard-elements-title">
+      <div class="section-head">
+        <div>
+          <h2 id="dashboard-elements-title">Éléments du tableau de bord</h2>
+          <span class="small">Principaux composants inclus dans la vue de reporting</span>
+        </div>
+      </div>
+
+      <div class="skills-grid">
+        <article class="skill-card">
+          <div class="skill-top">
+            <div class="skill-ico" aria-hidden="true">🎯</div>
+            <div>
+              <strong>Résumé des KPI</strong>
+              <div class="small">Indicateurs de performance rapides</div>
+            </div>
+          </div>
+
+          <p class="small">
+            Les éléments de style KPI aident les utilisateurs à comprendre les valeurs les plus importantes sans lire l'ensemble de données complet.
+          </p>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-top">
+            <div class="skill-ico" aria-hidden="true">📉</div>
+            <div>
+              <strong>Vue des tendances</strong>
+              <div class="small">Performances dans le temps</div>
+            </div>
+          </div>
+
+          <p class="small">
+            Les visuels de tendances aident les utilisateurs à voir comment les performances évoluent au fil des périodes.
+          </p>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-top">
+            <div class="skill-ico" aria-hidden="true">🏷️</div>
+            <div>
+              <strong>Comparaison des catégories</strong>
+              <div class="small">Comparez les produits ou les groupes</div>
+            </div>
+          </div>
+
+          <p class="small">
+            Les visuels de comparaison facilitent l’identification des domaines de performance les plus forts et les plus faibles.
+          </p>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-top">
+            <div class="skill-ico" aria-hidden="true">📄</div>
+            <div>
+              <strong>Mise en page prête pour le rapport</strong>
+              <div class="small">Présentation épurée du tableau de bord</div>
+            </div>
+          </div>
+
+          <p class="small">
+            Le tableau de bord a été organisé de manière à pouvoir être partagé au format PDF ou révisé directement à partir du classeur.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Results -->
+    <section class="card reveal" style="margin-top:16px;" aria-labelledby="results-title">
+      <div class="section-head">
+        <div>
+          <h2 id="results-title">Résultat</h2>
+          <span class="small">Ce que le projet démontre</span>
+        </div>
+      </div>
+
+      <div class="project-brief">
+        <div>
+          <span class="project-label">Des rapports plus clairs</span>
+          <p>
+            Le tableau de bord transforme les informations de la feuille de calcul en un résumé visuel plus clair et plus facile à consulter.
+          </p>
+        </div>
+
+        <div>
+          <span class="project-label">Meilleure communication</span>
+          <p>
+            Le format du tableau de bord permet d'expliquer les performances sans obliger le spectateur à inspecter chaque ligne brute.
+          </p>
+        </div>
+
+        <div>
+          <span class="project-label">Structure réutilisable</span>
+          <p>
+            La structure du classeur peut être améliorée et réutilisée pour des besoins similaires de reporting des petites entreprises.
+          </p>
+        </div>
+
+        <div>
+          <span class="project-label">Preuve pour le portfolio</span>
+          <p>
+            Le projet fournit une preuve visible des compétences en matière de conception de tableaux de bord, de reporting Excel et de présentation d'analyses.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- What I Learned -->
+    <section class="card reveal" style="margin-top:16px;" aria-labelledby="learning-title">
+      <div class="section-head">
+        <div>
+          <h2 id="learning-title">Ce que j'ai appris</h2>
+          <span class="small">Leçons techniques et pratiques du projet</span>
+        </div>
+      </div>
+
+      <div class="skills-grid">
+        <article class="skill-card">
+          <div class="skill-top">
+            <div class="skill-ico" aria-hidden="true">🧠</div>
+            <div>
+              <strong>Penser du point de vue de l’utilisateur</strong>
+              <div class="small">Les utilisateurs du tableau de bord ont d'abord besoin de clarté</div>
+            </div>
+          </div>
+
+          <p class="small">
+            Un tableau de bord doit rendre les informations plus faciles à comprendre, pas seulement plus colorées.
+          </p>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-top">
+            <div class="skill-ico" aria-hidden="true">🧹</div>
+            <div>
+              <strong>La structure compte</strong>
+              <div class="small">Une organisation propre améliore le reporting</div>
+            </div>
+          </div>
+
+          <p class="small">
+            Un classeur bien organisé facilite la création de tableaux de bord et les mises à jour futures.
+          </p>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-top">
+            <div class="skill-ico" aria-hidden="true">📊</div>
+            <div>
+              <strong>Les visuels doivent répondre aux questions</strong>
+              <div class="small">Chaque graphique a un but</div>
+            </div>
+          </div>
+
+          <p class="small">
+            Les graphiques sont utiles lorsqu'ils aident les utilisateurs à comparer, détecter des tendances ou comprendre rapidement les performances.
+          </p>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-top">
+            <div class="skill-ico" aria-hidden="true">🚀</div>
+            <div>
+              <strong>La publication améliore la crédibilité</strong>
+              <div class="small">Les projets doivent être faciles d’accès</div>
+            </div>
+          </div>
+
+          <p class="small">
+            Le partage du fichier PDF, du fichier Excel et du référentiel facilite l'examen du projet par les recruteurs et les clients.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Project Files -->
+    <section class="card reveal" style="margin-top:16px;" aria-labelledby="project-links-title">
+      <div class="section-head">
+        <div>
+          <h2 id="project-links-title">Fichiers de projet</h2>
+          <p class="summary">
+            Ouvrez le PDF du tableau de bord, téléchargez le classeur Excel ou consultez le référentiel sur GitHub.
+          </p>
+        </div>
+      </div>
+
+      <div class="contact-grid" aria-label="Liens vers les projets du tableau de bord des ventes">
+        <a
+          class="contact-card"
+          href="https://github.com/PacifiqueFashaho/sales-performance-dashboard"
+          target="_blank"
+          rel="noreferrer noopener"
+        >
+          <div class="cc-left">
+            <div class="cc-ico" aria-hidden="true">GH</div>
+            <div class="cc-meta">
+              <strong>Dépôt GitHub</strong>
+              <div class="small">Afficher les fichiers sources</div>
+            </div>
+          </div>
+          <div class="cc-go" aria-hidden="true">↗</div>
+        </a>
+
+        <a
+          class="contact-card"
+          href="https://github.com/PacifiqueFashaho/sales-performance-dashboard/blob/main/Sales_Dashboard.pdf"
+          target="_blank"
+          rel="noreferrer noopener"
+        >
+          <div class="cc-left">
+            <div class="cc-ico" aria-hidden="true">PDF</div>
+            <div class="cc-meta">
+              <strong>PDF du tableau de bord</strong>
+              <div class="small">Ouvrir l'aperçu du rapport</div>
+            </div>
+          </div>
+          <div class="cc-go" aria-hidden="true">↗</div>
+        </a>
+
+        <a
+          class="contact-card"
+          href="https://github.com/PacifiqueFashaho/sales-performance-dashboard/raw/main/Sales_Dashboard.xlsx"
+          target="_blank"
+          rel="noreferrer noopener"
+        >
+          <div class="cc-left">
+            <div class="cc-ico" aria-hidden="true">XLS</div>
+            <div class="cc-meta">
+              <strong>Classeur Excel</strong>
+              <div class="small">Télécharger le fichier source</div>
+            </div>
+          </div>
+          <div class="cc-go" aria-hidden="true">↗</div>
+        </a>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="card reveal" style="margin-top:16px;" aria-labelledby="case-study-cta-title">
+      <div class="section-head">
+        <div>
+          <h2 id="case-study-cta-title">Besoin d'un tableau de bord ou d'un rapport de données ?</h2>
+          <p class="summary">
+            Je peux aider à nettoyer les données, à organiser des feuilles de calcul, à créer des rapports et à créer des tableaux de bord pratiques pour les petites entreprises, les équipes, les ONG et les opérations sur le terrain.
+          </p>
+        </div>
+
+        <div class="btns">
+          <a class="btn primary" href="index.html#contact">
+            Me contacter
+          </a>
+
+          <a class="btn" href="projects.html">
+            Voir plus de projets
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="wrap">
+    <div class="site-footer__lead"><div><a class="site-footer__brand" href="index.html" aria-label="Page d&#x27;accueil de Pacifique Fashaho"><span class="dot" aria-hidden="true"></span><span><strong>Pacifique Fashaho</strong><small>Technicien de support informatique</small></span></a><p class="site-footer__summary">Basé à Goma, en RD Congo et ouvert aux emplois de support informatique, aux stages et aux opportunités pratiques à distance ou sur site.</p></div><div class="site-footer__actions" aria-label="Actions du recruteur"><a class="btn primary" href="index.html#contact">Contacter Pacifique</a><a class="btn" href="../Pacifique_Fashaho_CV_FR.pdf" target="_blank" rel="noreferrer noopener">Voir le CV</a></div></div>
+    <div class="site-footer__links"><nav aria-labelledby="footer-portfolio-title"><h2 id="footer-portfolio-title">Portfolio</h2><ul><li><a href="index.html">Accueil</a></li><li><a href="projects.html">Projets</a></li><li><a href="certifications.html">Certifications</a></li><li><a href="index.html#experience">Expérience</a></li></ul></nav><nav aria-labelledby="footer-professional-title"><h2 id="footer-professional-title">Professionnel</h2><ul><li><a href="mailto:pacifiquefashaho04@gmail.com">E-mail</a></li><li><a href="https://www.linkedin.com/in/pacifique-fashaho-8ab656388" target="_blank" rel="noreferrer noopener">LinkedIn <span aria-hidden="true">&nearr;</span></a></li><li><a href="https://github.com/PacifiqueFashaho" target="_blank" rel="noreferrer noopener">GitHub <span aria-hidden="true">&nearr;</span></a></li></ul></nav></div>
+    <div class="site-footer__bottom"><span>&copy; <span data-current-year>2026</span> Pacifique Fashaho</span><a class="site-footer__back" href="#main-content">Retour au début de la page <span aria-hidden="true">&uarr;</span></a></div>
+  </div></footer>
+
+  <!-- JavaScript -->
+  <script src="../assets/js/main.js" defer></script>
+</body>
+</html>
