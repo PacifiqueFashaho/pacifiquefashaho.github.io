@@ -1,0 +1,59 @@
+#resource-menu {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: .5rem;
+  margin-block: 1rem;
+}
+
+#resource-menu a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: .6rem .75rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  background: var(--soft-surface);
+  color: var(--text);
+  font-weight: 700;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+#resource-menu,
+.support-resources > section[id] {
+  scroll-margin-top: 6rem;
+}
+
+.resource-return {
+  display: none;
+}
+
+@media screen and (max-width: 720px) {
+  #resource-menu {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .support-resources .project-brief,
+  .support-resources .skills-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: .75rem;
+  }
+
+  .support-resources .project-label {
+    font-size: .8125rem;
+    letter-spacing: .035em;
+  }
+
+  .resource-return {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    margin-top: .5rem;
+    font-weight: 700;
+    color: var(--text);
+  }
+}
+
+@media print {
+  #resource-menu { display: none; }
+}

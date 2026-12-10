@@ -22,6 +22,7 @@
   <link rel="stylesheet" href="assets/css/style.css" />
   <link rel="stylesheet" href="assets/css/pages.css" />
   <link rel="stylesheet" href="assets/css/software-case-study.css" />
+  <link rel="stylesheet" href="assets/css/case-studies.css" />
   <meta property="og:title" content="AI-Assisted Data Quality Workflow | Pacifique Fashaho" />
   <meta property="og:description" content="Python, SQL, reporting automation, and a controlled AI review workflow demonstrated with synthetic data." />
   <meta property="og:image" content="https://pacifiquefashaho.me/assets/images/social/projects.png" />
@@ -46,15 +47,86 @@
   <div id="loader" aria-hidden="true" hidden><div class="spinner"></div></div><a href="#main-content" class="skip-link">Skip to content</a><div class="progress-bar" id="progressBar" aria-hidden="true"></div><button id="toTop" type="button" aria-label="Back to top" hidden>↑ Top</button>
   <header class="topbar has-compact-nav"><div class="wrap"><a class="brand" href="index.html" aria-label="Go to Pacifique Fashaho homepage"><span class="dot" aria-hidden="true"></span><span>Pacifique Fashaho</span></a><button class="nav-toggle" id="navToggle" type="button" aria-controls="primaryNavigation" aria-expanded="false" aria-label="Open navigation menu"><span class="nav-toggle-icon" aria-hidden="true"><span></span><span></span><span></span></span><span class="nav-toggle-text">Menu</span></button><nav id="primaryNavigation" aria-label="Primary navigation"><a href="index.html">About</a><a href="portfolio.html">Portfolio</a><a href="projects.html" aria-current="location">Projects</a><a href="certifications.html">Certifications</a><a href="services.html">Services</a><a class="nav-primary-action" href="portfolio.html#contact">Contact Me <span aria-hidden="true">&rarr;</span></a></nav><div class="language-switcher" aria-label="Language selection"><a href="project-ai-data-quality-workflow.html" lang="en" hreflang="en" aria-current="page">EN</a><span class="language-switcher-separator" aria-hidden="true">/</span><a href="fr/project-ai-data-quality-workflow.html" lang="fr" hreflang="fr">FR</a></div><button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" aria-pressed="false"><span class="theme-toggle-icon" aria-hidden="true">☾</span><span class="theme-toggle-text">Theme</span></button></div></header>
   <main id="main-content" class="wrap">
-    <section class="card software-hero reveal" aria-labelledby="case-title"><div><div class="software-classification"><span>Featured evidence</span><span>Synthetic data</span><span>Human-reviewed AI</span></div><h1 class="title" id="case-title">AI-Assisted Data Quality &amp; Reporting Workflow</h1><p class="summary">I designed and implemented a reproducible Python and SQL workflow that validates operational data, reconciles metrics, produces Excel and HTML reports, and controls AI-generated summaries through automated claim checks and separate human approval.</p><div class="btns"><a class="btn primary" href="#evidence">Review verified evidence</a><a class="btn" href="assets/data/ai-data-quality-workflow/evidence-manifest.json">Open evidence manifest</a></div></div><div class="software-terminal" aria-label="Verified workflow result"><header><span>FIELDLINK / VERIFIED RUN</span><span>PASS</span></header><code><span class="pass">✓</span> 900 synthetic records generated<br /><span class="pass">✓</span> 840 accepted · 60 rejected<br /><span class="pass">✓</span> 10 SQL metrics reconciled<br /><span class="pass">✓</span> Excel + HTML reports produced<br /><span class="pass">✓</span> Structured AI draft validated<br /><span class="pass">✓</span> Human decision: APPROVED</code></div></section>
-    <div class="software-snapshot" aria-label="Verified project scope"><div><strong>900</strong><span>Synthetic source records</span></div><div><strong>66</strong><span>Injected defect events reconciled</span></div><div><strong>10</strong><span>Approved SQL metrics</span></div><div><strong>93</strong><span>Automated project tests passed</span></div></div>
-    <section class="card software-section reveal" aria-labelledby="problem-title"><div class="section-head"><div><p class="small">Operational problem</p><h2 id="problem-title">Turn imperfect records into trustworthy reporting</h2><p class="summary">Reporting workflows need clear validation, traceable metrics, usable outputs, and safeguards when AI assists with narrative drafting.</p></div></div><div class="software-grid"><article class="software-decision"><span>Data quality</span><h3>Reject defects without losing evidence</h3><p>Ordered rules normalize accepted values, preserve safe exception records, and reconcile every deliberately injected defect.</p></article><article class="software-decision"><span>Decision support</span><h3>Separate approved metrics from AI wording</h3><p>SQL defines authoritative values. AI receives aggregate metrics only and cannot calculate, approve, or publish its own claims.</p></article><article class="software-decision"><span>Reporting</span><h3>Keep useful outputs available without AI</h3><p>Deterministic JSON, Excel, HTML, and accessible charts remain complete when a provider fails or a draft is rejected.</p></article><article class="software-decision"><span>Governance</span><h3>Require automated controls and a person</h3><p>Schema, numeric, semantic, privacy, and limitation checks run before an append-only human review decision.</p></article></div></section>
-    <section class="card software-section reveal" aria-labelledby="flow-title"><div class="section-head"><div><p class="small">Implementation</p><h2 id="flow-title">A controlled path from raw data to reviewed insight</h2></div></div><ol class="software-flow"><li><strong>Generate</strong><span>Fixed seed and defect manifest</span></li><li><strong>Validate</strong><span>Normalize, reject, reconcile</span></li><li><strong>Analyze</strong><span>SQLite and versioned SQL</span></li><li><strong>Report</strong><span>JSON, Excel, HTML, charts</span></li><li><strong>Review AI</strong><span>Claims checked, then approved</span></li></ol></section>
-    <section class="card software-section reveal" id="evidence" aria-labelledby="evidence-title"><div class="section-head"><div><p class="small">Published evidence</p><h2 id="evidence-title">Sanitized artifacts recruiters can inspect</h2><p class="summary">These files preserve aggregate results and review evidence while excluding credentials, account details, provider payloads, local paths, rejected drafts, and row-level records.</p></div></div><div class="software-proof-panel"><ul class="software-checks"><li>HTTP 200 live Responses API demonstration with a fixed model snapshot</li><li>3,921 total tokens recorded for the passing attempt</li><li>All automated claim controls passed before human review</li><li>Ten human-review checklist items passed and final state recorded as approved</li><li>Temporary restricted credential revoked after verification</li><li>Exact artifact hashes enforced by contract tests</li></ul><div class="software-terminal"><header><span>PUBLIC EVIDENCE</span><span>SANITIZED</span></header><code><a href="assets/data/ai-data-quality-workflow/verification-summary.json">verification-summary.json</a><br /><a href="assets/data/ai-data-quality-workflow/approved-narrative.json">approved-narrative.json</a><br /><a href="assets/data/ai-data-quality-workflow/review-receipt.json">review-receipt.json</a><br /><a href="assets/data/ai-data-quality-workflow/evidence-manifest.json">evidence-manifest.json</a></code></div></div></section>
-    <section class="card software-section software-boundary reveal" aria-labelledby="boundary-title"><div class="section-head"><div><p class="small">Evidence boundary</p><h2 id="boundary-title">A professional demonstration—not a production claim</h2><p class="summary">This is a self-directed portfolio project using fictional data. The live API call was a bounded local demonstration, not a client deployment, enterprise workload, model-development result, or measured organizational impact.</p></div></div></section>
-    <section class="card software-section software-cta reveal" aria-labelledby="next-title"><div class="section-head"><div><p class="small">Related capabilities</p><h2 id="next-title">Data analytics, AI controls, systems thinking, and automation</h2><p class="summary">The project demonstrates how I combine technical implementation with evidence, documentation, safe boundaries, and practical reporting.</p></div><div class="btns"><a class="btn primary" href="portfolio.html#contact">Discuss an opportunity</a><a class="btn" href="projects.html">Explore more projects</a><a class="btn" href="portfolio.html#skills">Review capabilities</a></div></div></section>
+    <section class="card software-hero reveal" aria-labelledby="case-title">
+      <div>
+        <div class="software-classification"><span>Portfolio project</span><span>Synthetic data</span></div>
+        <h1 class="title" id="case-title">How I check an AI-assisted report</h1>
+        <p class="summary">When I helped field teams prepare reports, part of my job was checking the records for missing information. I took a similar question into this portfolio project. If I ask AI to draft a summary, can I trace every number back to the records I used?</p>
+        <div class="btns">
+          <a class="btn primary" href="#workflow">See How It Works</a>
+          <a class="btn" href="#evidence">Inspect the Evidence</a>
+        </div>
+      </div>
+      <div class="software-decision">
+        <h2>What happened in the test</h2>
+        <p>I tested my tool on <strong>900 synthetic requests</strong>. It accepted <strong>840</strong> for the report and kept the other <strong>60</strong> in a rejection log. That gave me a way to explain the difference before I even opened the AI draft.</p>
+      </div>
+    </section>
+
+    <section class="card software-section reveal" aria-labelledby="problem-title">
+      <div class="section-head">
+        <div><h2 id="problem-title">Where did the numbers in the summary come from?</h2></div>
+      </div>
+      <div class="software-grid">
+        <article class="software-decision">
+          <h3>Checking the accepted record count</h3>
+          <p><strong>900 rows received − 60 rejected = 840 accepted.</strong></p>
+          <p>From the approved AI summary</p>
+          <blockquote cite="assets/data/ai-data-quality-workflow/approved-narrative.json"><p>Synthetic data shows 900 raw source rows, 840 accepted requests, and 60 rejected requests.</p></blockquote>
+          <a href="assets/data/ai-data-quality-workflow/approved-narrative.json">Read the claim and its metric references (JSON)</a>
+        </article>
+        <article class="software-decision">
+          <h3>What I ask the model to do</h3>
+          <p>I calculate the figures in SQL and build the reports first. My prompt gives the model those figures and asks it to summarize them. That lets me compare each claim with the SQL result it refers to. If the draft fails a check, I can still use the Excel report.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="card software-section reveal" id="workflow" aria-labelledby="flow-title">
+      <div class="section-head"><div><h2 id="flow-title">From Raw Records to a Reviewed Summary</h2></div></div>
+      <ol class="software-flow">
+        <li><strong>Test data</strong><span>I created fictional requests with known errors so I could repeat the test.</span></li>
+        <li><strong>Record checks</strong><span>My Python script standardizes the accepted values and logs the rejected records.</span></li>
+        <li><strong>Calculations</strong><span>I calculate and cross-check the totals in SQLite. I keep the SQL queries under version control.</span></li>
+        <li><strong>Reports</strong><span>The script writes the Excel, HTML and JSON files and produces the charts.</span></li>
+        <li><strong>Review</strong><span>When I request an AI draft, it goes through automated checks before the final human review.</span></li>
+      </ol>
+    </section>
+
+    <section class="card software-section reveal" id="evidence" aria-labelledby="evidence-title">
+      <div class="section-head">
+        <div>
+          <h2 id="evidence-title">How to check my test run</h2>
+          <p class="summary">To check a figure, open the approved summary and look for the metric reference beside the claim. The review record shows what was checked before the draft was approved.</p>
+        </div>
+      </div>
+      <div class="software-proof-panel">
+        <ul class="software-checks">
+          <li>The workflow reconciled 10 SQL metrics and 66 deliberately introduced defects.</li>
+          <li>Automated checks validated the draft’s structure, claims, and privacy rules. The test also verified that the reports stayed available through the fallback path.</li>
+          <li>The reviewer approved the draft after completing all 10 checklist items.</li>
+        </ul>
+        <div class="software-decision">
+          <h3>Evidence files</h3>
+          <ul>
+            <li><a href="assets/data/ai-data-quality-workflow/verification-summary.json">Verification summary</a></li>
+            <li><a href="assets/data/ai-data-quality-workflow/approved-narrative.json">Approved summary and metric references</a></li>
+            <li><a href="assets/data/ai-data-quality-workflow/review-receipt.json">Human review record</a></li>
+            <li><a href="assets/data/ai-data-quality-workflow/evidence-manifest.json">Evidence manifest and file hashes</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="card software-section software-cta reveal" aria-labelledby="next-title">
+      <div class="section-head"><div><h2 id="next-title">Explore More Work</h2></div></div>
+      <div class="btns">
+        <a class="btn primary" href="projects.html">Browse Projects</a>
+        <a class="btn" href="portfolio.html#contact">Contact Me</a>
+      </div>
+    </section>
   </main>
-  <footer class="site-footer"><div class="wrap"><div class="site-footer__lead"><div><a class="site-footer__brand" href="index.html" aria-label="Pacifique Fashaho homepage"><span class="dot" aria-hidden="true"></span><span><strong>Pacifique Fashaho</strong><small>Computer Science Professional</small></span></a><p class="site-footer__summary">Working across data analytics, artificial intelligence, IT systems, and automation to improve digital operations.</p></div><div class="site-footer__actions" aria-label="Professional actions"><a class="btn primary" href="portfolio.html#contact">Contact Pacifique</a><a class="btn" href="Pacifique_Fashaho_CV.pdf" target="_blank" rel="noreferrer noopener">View Resume</a></div></div><div class="site-footer__links"><nav aria-label="Portfolio links"><ul><li><a href="index.html">About</a></li><li><a href="projects.html">Projects</a></li><li><a href="it-support-knowledge.html">Knowledge Guides</a></li></ul></nav></div><div class="site-footer__bottom"><span>&copy; <span data-current-year>2026</span> Pacifique Fashaho</span><a href="privacy.html">Privacy &amp; Analytics</a><a class="site-footer__back" href="#main-content">Back to page start <span aria-hidden="true">↑</span></a></div></div></footer>
+  <footer class="site-footer"><div class="wrap"><div class="site-footer__lead"><div><a class="site-footer__brand" href="index.html" aria-label="Pacifique Fashaho homepage"><span class="dot" aria-hidden="true"></span><span><strong>Pacifique Fashaho</strong><small>IT Professional</small></span></a><p class="site-footer__summary">Working across data analytics, artificial intelligence, IT systems, and automation to improve digital operations.</p></div><div class="site-footer__actions" aria-label="Professional actions"><a class="btn primary" href="portfolio.html#contact">Contact Pacifique</a><a class="btn" href="Pacifique_Fashaho_CV.pdf" target="_blank" rel="noreferrer noopener">View Resume</a></div></div><div class="site-footer__links"><nav aria-label="Portfolio links"><ul><li><a href="index.html">About</a></li><li><a href="projects.html">Projects</a></li><li><a href="it-support-knowledge.html">Knowledge Guides</a></li></ul></nav></div><div class="site-footer__bottom"><span>&copy; <span data-current-year>2026</span> Pacifique Fashaho</span><a href="privacy.html">Privacy &amp; Analytics</a><a class="site-footer__back" href="#main-content">Back to page start <span aria-hidden="true">↑</span></a></div></div></footer>
   <script src="assets/js/main.js" defer></script>
 </body>
 </html>

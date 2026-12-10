@@ -53,3 +53,77 @@
 @media(max-width:900px){.services-hero__layout,.services-section__head,.service-contact{grid-template-columns:1fr}.service-offers{grid-template-columns:1fr}.service-process{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.services-hero,.services-section{padding:22px}.services-hero h1{font-size:38px}.service-process,.service-boundary{grid-template-columns:1fr}.services-hero__actions,.service-contact__actions{align-items:stretch}.services-hero__actions .btn,.service-contact__actions .btn{width:100%;justify-content:center}}
 @media(prefers-reduced-motion:reduce){.services-page *{scroll-behavior:auto}.service-offer__media img{transition:none}.service-offer:hover .service-offer__media img{transform:none}}
+
+.service-offer > p + ul {
+  margin-top: 1rem;
+}
+
+.service-offer--support .service-offer__evidence {
+  color: var(--hero-accent);
+}
+
+.service-offer--software .service-offer__evidence {
+  color: var(--hero-development);
+}
+
+.service-offer--data .service-offer__evidence {
+  color: var(--hero-data);
+}
+
+.service-offer__evidence a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem;
+  min-height: 44px;
+  color: inherit;
+}
+
+.service-shortcuts {
+  display: none;
+}
+
+@media (max-width: 720px) {
+  .service-shortcuts {
+    display: grid;
+    margin-top: 1rem;
+  }
+
+  .service-shortcuts a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: .75rem;
+    min-height: 44px;
+    padding-block: .45rem;
+    border-bottom: 1px solid var(--line);
+    color: var(--text);
+    font-weight: 700;
+  }
+
+  .services-section__head {
+    gap: .65rem;
+  }
+
+  .service-offer {
+    scroll-margin-block-start: 6rem;
+  }
+
+  .service-offer__media {
+    max-height: 8rem;
+    aspect-ratio: auto;
+    height: 28vw;
+    margin-bottom: .25rem;
+  }
+
+  .service-step {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    column-gap: .75rem;
+  }
+
+  .service-step::before {
+    grid-row: span 2;
+    margin: .25rem 0 0;
+  }
+}

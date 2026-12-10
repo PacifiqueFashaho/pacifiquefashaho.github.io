@@ -150,7 +150,7 @@ const DATA = {
     htmlTitle: "Pacifique Fashaho - Professional CV",
     description: "Data analytics, artificial intelligence, IT systems, and automation",
     filename: "Pacifique_Fashaho_CV_candidate.pdf",
-    profession: "Computer Science Professional",
+    profession: "IT Professional",
     disciplines: "Data Analytics | Artificial Intelligence | IT Systems | Automation",
     location: "Goma, DR Congo",
     websiteLabel: "pacifiquefashaho.me",
@@ -182,6 +182,14 @@ const DATA = {
           "Provide technical support for computers, printers, Internet access, and office applications.",
           "Install, configure, and maintain Windows, drivers, antivirus tools, and productivity software.",
           "Troubleshoot hardware, software, connectivity, printing, and scanning issues, and assist users with digital documents and online services.",
+        ],
+      },
+      {
+        title: "Online Volunteer | Digital Code Awareness Campaign",
+        organization: "UNDP through United Nations Volunteers (UNV)",
+        date: "September - October 2026",
+        bullets: [
+          "Worked with fellow volunteers to prepare digital content for UNDP’s campaign to raise awareness of the DRC Digital Code.",
         ],
       },
       {
@@ -271,9 +279,10 @@ const DATA = {
     ],
     education: [
       ["Bachelor of Science in Computer Science", "University of the People | Online | Expected April 2027", null],
+      ["Associate Degree in Computer Science", "University of the People | Completed September 2026", null],
       ["State Diploma in General Pedagogy - 2024", "École d'Application du Cepromad | Goma, DR Congo", null],
     ],
-    languages: "French - Very good | English - Very good | Available for remote and on-site opportunities",
+    languages: "French - Very good | English - Very good | Kiswahili | Available for remote and on-site opportunities",
     footer: "Pacifique Fashaho | Professional CV",
   },
   fr: {
@@ -281,7 +290,7 @@ const DATA = {
     htmlTitle: "Pacifique Fashaho - CV professionnel",
     description: "Analyse de données, intelligence artificielle, systèmes informatiques et automatisation",
     filename: "Pacifique_Fashaho_CV_FR_candidate.pdf",
-    profession: "Professionnel en informatique",
+    profession: "Professionnel de l’informatique",
     disciplines: "Analyse de données | Intelligence artificielle | Systèmes informatiques | Automatisation",
     location: "Goma, RD Congo",
     websiteLabel: "pacifiquefashaho.me/fr/",
@@ -313,6 +322,14 @@ const DATA = {
           "Assurer le support technique des ordinateurs, imprimantes, connexions Internet et applications bureautiques.",
           "Installer, configurer et maintenir Windows, les pilotes, les antivirus et les logiciels de productivité.",
           "Dépanner les problèmes matériels, logiciels, de connectivité, d'impression et de numérisation, et accompagner les utilisateurs pour les documents numériques et les services en ligne.",
+        ],
+      },
+      {
+        title: "Volontaire en ligne | Campagne de sensibilisation au Code du numérique",
+        organization: "PNUD via le programme des Volontaires des Nations Unies (VNU)",
+        date: "Septembre - octobre 2026",
+        bullets: [
+          "Avec d’autres volontaires, j’ai préparé des contenus numériques pour faire connaître le Code du numérique en RDC.",
         ],
       },
       {
@@ -402,9 +419,10 @@ const DATA = {
     ],
     education: [
       ["Bachelor of Science in Computer Science - Informatique", "University of the People | En ligne | Diplôme prévu en avril 2027", null],
+      ["Associate Degree en informatique", "University of the People | Obtenu en septembre 2026", null],
       ["Diplôme d'État en pédagogie générale - 2024", "École d'Application du Cepromad | Goma, RD Congo", null],
     ],
-    languages: "Français - Très bon | Anglais - Très bon | Disponible pour des opportunités à distance et sur site",
+    languages: "Français - Très bon | Anglais - Très bon | Kiswahili | Disponible pour des opportunités à distance et sur site",
     footer: "Pacifique Fashaho | CV professionnel",
   },
 };
@@ -438,8 +456,8 @@ function education(data) {
 }
 
 function render(data) {
-  const firstRoles = data.roles.slice(0, 3).map(role).join("");
-  const remainingRoles = data.roles.slice(3).map(role).join("");
+  const firstRoles = data.roles.slice(0, 4).map(role).join("");
+  const remainingRoles = data.roles.slice(4).map(role).join("");
   const projects = data.projects.map(project).join("");
   const credentials = list(
     data.credentials.map(credential),

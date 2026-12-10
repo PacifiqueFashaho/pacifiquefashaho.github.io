@@ -21,6 +21,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../assets/css/style.css" />
   <link rel="stylesheet" href="../assets/css/pages.css" />
+  <link rel="stylesheet" href="../assets/css/case-studies.css" />
   <meta property="og:title" content="Dépannage réseau et imprimante partagée | Pacifique Fashaho" />
   <meta property="og:description" content="Processus représentatif pour diagnostiquer la connectivité et les imprimantes partagées, valider le service rétabli et décider quand transmettre l’incident." />
   <meta property="og:image" content="https://pacifiquefashaho.me/assets/images/social/network-printer-fr.png" />
@@ -105,47 +106,41 @@
     <section class="card reveal" aria-labelledby="case-study-title">
       <div class="section-head">
         <div>
-          <p class="small">Processus représentatif de support informatique</p>
-          <h1 class="title" id="case-study-title">Dépannage de la connectivité réseau et d’une imprimante partagée</h1>
-          <p class="summary">
-            Un processus réutilisable montrant comment distinguer un problème de connexion d’un problème
-            d’imprimante, de service Windows, de pilote ou d’accès. Il représente des méthodes pratiques
-            de support et ne décrit pas l’incident d’un client précis.
-          </p>
+          <p class="small">Exemple de dépannage</p>
+          <h1 class="title" id="case-study-title">Quand une imprimante partagée ne répond plus</h1>
+          <p class="summary">Chez SMITH, j’aide les clients à imprimer et à numériser leurs documents. Voici comment j’aborderais un cas courant : une personne envoie un document depuis son poste Windows, mais rien ne sort. Je lui demanderais d’abord si quelqu’un d’autre arrive à imprimer sur cette imprimante.</p>
         </div>
         <div class="btns">
-          <a class="btn primary" href="it-support-resources.html#network-printer-checklist">Utiliser la liste</a>
+          <a class="btn primary" href="#diagnostic-workflow">Voir les étapes du diagnostic</a>
+          <a class="btn" href="it-support-resources.html#network-printer-checklist">Consulter la liste de vérification</a>
           <a class="btn" href="projects.html">← Retour aux projets</a>
         </div>
       </div>
-      <div class="stats" aria-label="Résumé du processus">
-        <div class="stat"><span class="stat-num">8</span><span class="label">Étapes de diagnostic</span></div>
-        <div class="stat"><span class="stat-num">3</span><span class="label">Couches de service</span></div>
-        <div class="stat"><span class="stat-num">5</span><span class="label">Motifs d’escalade</span></div>
-      </div>
     </section>
 
-    <section class="card reveal" style="margin-top:16px;" aria-labelledby="scope-title">
-      <div class="section-head"><div><h2 id="scope-title">Scénario et limite de preuve</h2><span class="small">Une démonstration transparente du portfolio</span></div></div>
+    <section class="card reveal" aria-labelledby="scope-title">
+      <div class="section-head"><div><h2 id="scope-title">Comment je chercherais la cause</h2></div></div>
       <div class="project-brief">
-        <div><span class="project-label">Symptômes représentatifs</span><p>Un utilisateur Windows ne peut pas atteindre les services attendus, trouver une imprimante partagée ou terminer une impression. L’utilisateur peut d’abord suivre les <a href="windows-wifi-no-internet-safe-checks.html">observations Wi-Fi sûres avant le diagnostic du technicien</a>.</p></div>
-        <div><span class="project-label">Impact opérationnel</span><p>Les interruptions de connexion et d’impression peuvent bloquer la communication, la gestion de documents et le travail courant.</p></div>
-        <div><span class="project-label">Objectif</span><p>Localiser la couche affectée, appliquer l’action sûre la moins perturbatrice, valider la tâche d’origine et documenter le résultat.</p></div>
-        <div><span class="project-label">Limite de preuve</span><p>Aucun client, ticket, organisme, adresse privée, schéma réseau, délai de résolution ou résultat garanti n’est représenté.</p></div>
+        <div>
+          <span class="project-label">Un seul poste est touché</span>
+          <p>Si les autres utilisateurs arrivent à imprimer, je commencerais par vérifier la connexion du poste concerné, l’imprimante sélectionnée et la file d’attente.</p>
+        </div>
+        <div>
+          <span class="project-label">Plusieurs utilisateurs sont touchés</span>
+          <p>Si plusieurs utilisateurs rencontrent le même problème, je vérifierais d’abord l’imprimante partagée et sa connexion au réseau.</p>
+        </div>
+        <div>
+          <span class="project-label">Vérifier avec l’utilisateur</span>
+          <p>J’imprimerais une page de test, puis je demanderais à la personne de relancer son document. C’est ce dernier essai qui me dirait si elle peut reprendre son travail.</p>
+        </div>
+        <div>
+          <span class="project-label">Consigner le résultat</span>
+          <p>Je noterais quels postes étaient touchés, ce que les vérifications ont montré, les modifications apportées et le résultat du nouvel essai, sans identifier les utilisateurs.</p>
+        </div>
       </div>
     </section>
 
-    <section class="card reveal" style="margin-top:16px;" aria-labelledby="tools-title">
-      <div class="section-head"><div><h2 id="tools-title">Outils et points d’observation</h2><span class="small">Contrôles intégrés avant toute action perturbatrice</span></div></div>
-      <div class="skills-grid">
-        <article class="skill-card"><div class="skill-top"><div class="skill-ico" aria-hidden="true">1</div><div><strong>Contrôles physiques et de l’adaptateur</strong><div class="small">Alimentation, câbles, Wi-Fi, Ethernet, état du lien</div></div></div><p class="small">Confirmer que l’appareil et le chemin de connexion sont disponibles avant de modifier le logiciel.</p></article>
-        <article class="skill-card"><div class="skill-top"><div class="skill-ico" aria-hidden="true">2</div><div><strong>Outils réseau Windows</strong><div class="small">Paramètres, ipconfig, ping, nslookup</div></div></div><p class="small">Distinguer la configuration locale, la passerelle, l’accès externe et la résolution DNS.</p></article>
-        <article class="skill-card"><div class="skill-top"><div class="skill-ico" aria-hidden="true">3</div><div><strong>Contrôles d’impression</strong><div class="small">File, périphérique par défaut, spouleur, pilote</div></div></div><p class="small">Déterminer si Windows, le partage ou l’imprimante empêche la sortie.</p></article>
-        <article class="skill-card"><div class="skill-top"><div class="skill-ico" aria-hidden="true">4</div><div><strong>Compte rendu de support</strong><div class="small">Symptômes, tests, actions, résultats</div></div></div><p class="small">Conserver un relevé concis et anonymisé qu’un autre technicien peut comprendre.</p></article>
-      </div>
-    </section>
-
-    <section class="card reveal" style="margin-top:16px;" aria-labelledby="workflow-title">
+    <section id="diagnostic-workflow" class="card reveal" aria-labelledby="workflow-title">
       <div class="section-head"><div><h2 id="workflow-title">Processus de diagnostic en huit étapes</h2><span class="small">Des contrôles simples aux tests propres au service</span></div></div>
       <div class="timeline">
         <article class="timeline-item"><details class="timeline-card" open><summary><span class="timeline-marker" aria-hidden="true"></span><span class="logo-box"><span aria-hidden="true">1</span></span><span class="timeline-head"><strong>Confirmer le périmètre et l’impact</strong><span class="small">Un appareil, plusieurs utilisateurs, le réseau, l’imprimante ou une application ?</span></span></summary><ul><li>Noter la tâche exacte qui échoue et tout changement récent.</li><li>Vérifier si d’autres services ou utilisateurs sont affectés.</li><li>Éviter de collecter des données privées inutiles.</li></ul></details></article>
@@ -159,7 +154,18 @@
       </div>
     </section>
 
-    <section class="card reveal" style="margin-top:16px;" aria-labelledby="escalation-title">
+    <section class="card reveal" aria-labelledby="tools-title">
+      <div class="section-head"><div><h2 id="tools-title">Outils et points d’observation</h2><span class="small">Contrôles intégrés avant toute action perturbatrice</span></div></div>
+      <p>Si le poste a aussi du mal à se connecter à Internet, commencez par ces <a href="windows-wifi-no-internet-safe-checks.html">vérifications Wi-Fi sans risque</a>.</p>
+      <div class="skills-grid">
+        <article class="skill-card"><div class="skill-top"><div class="skill-ico" aria-hidden="true">1</div><div><strong>Contrôles physiques et de l’adaptateur</strong><div class="small">Alimentation, câbles, Wi-Fi, Ethernet, état du lien</div></div></div><p class="small">Confirmer que l’appareil et le chemin de connexion sont disponibles avant de modifier le logiciel.</p></article>
+        <article class="skill-card"><div class="skill-top"><div class="skill-ico" aria-hidden="true">2</div><div><strong>Outils réseau Windows</strong><div class="small">Paramètres, ipconfig, ping, nslookup</div></div></div><p class="small">Distinguer la configuration locale, la passerelle, l’accès externe et la résolution DNS.</p></article>
+        <article class="skill-card"><div class="skill-top"><div class="skill-ico" aria-hidden="true">3</div><div><strong>Contrôles d’impression</strong><div class="small">File, périphérique par défaut, spouleur, pilote</div></div></div><p class="small">Déterminer si Windows, le partage ou l’imprimante empêche la sortie.</p></article>
+        <article class="skill-card"><div class="skill-top"><div class="skill-ico" aria-hidden="true">4</div><div><strong>Compte rendu de support</strong><div class="small">Symptômes, tests, actions, résultats</div></div></div><p class="small">Conserver un relevé concis et anonymisé qu’un autre technicien peut comprendre.</p></article>
+      </div>
+    </section>
+
+    <section class="card reveal" aria-labelledby="escalation-title">
       <div class="section-head"><div><h2 id="escalation-title">Décision d’escalade</h2><span class="small">S’arrêter lorsque l’autorité, la sécurité ou le périmètre change</span></div></div>
       <div class="skills-grid">
         <article class="skill-card"><div class="skill-top"><div class="skill-ico" aria-hidden="true">A</div><div><strong>Accès ou politique</strong><div class="small">Droits administratifs ou permission de partage nécessaires</div></div></div></article>
@@ -170,9 +176,9 @@
       </div>
     </section>
 
-    <section class="card reveal" style="margin-top:16px;" aria-labelledby="evidence-title">
+    <section class="card reveal" aria-labelledby="evidence-title">
       <div class="section-head">
-        <div><h2 id="evidence-title">Continuer les preuves de support informatique</h2><p class="summary">Consultez la préparation d’un poste, le processus général ou les listes réutilisables.</p></div>
+        <div><h2 id="evidence-title">Autres exemples de mon travail en support</h2></div>
         <div class="btns">
           <a class="btn primary" href="project-workstation-user-setup.html">Configuration du poste et de l’utilisateur</a>
           <a class="btn" href="project-it-support-case-study.html">Processus principal</a>
