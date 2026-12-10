@@ -79,9 +79,15 @@
     prompt.className = "analytics-consent";
     prompt.setAttribute("aria-labelledby", "analytics-consent-title");
     prompt.innerHTML = language === "fr"
-      ? '<div><strong id="analytics-consent-title">Mesure d’audience facultative</strong><p>Autorisez des mesures agrégées pour améliorer ce portfolio. Aucun formulaire, message ou identifiant personnalisé n’est envoyé.</p></div><div class="analytics-consent__actions"><button class="btn primary" type="button" data-analytics-consent="granted">Autoriser</button><button class="btn" type="button" data-analytics-consent="denied">Continuer sans mesure</button><a href="privacy.html">Détails</a></div>'
-      : '<div><strong id="analytics-consent-title">Optional analytics</strong><p>Allow aggregate measurements that help improve this portfolio. No form values, messages, or custom identifiers are sent.</p></div><div class="analytics-consent__actions"><button class="btn primary" type="button" data-analytics-consent="granted">Allow</button><button class="btn" type="button" data-analytics-consent="denied">Continue without analytics</button><a href="privacy.html">Details</a></div>';
-    document.body.append(prompt);
+      ? '<div><strong id="analytics-consent-title">Mesure d’audience facultative</strong><p>Les statistiques de visite m’aident à améliorer ce site. Aucun message, champ de formulaire ou identifiant personnalisé n’est envoyé.</p></div><div class="analytics-consent__actions"><button class="btn primary" type="button" data-analytics-consent="granted">Autoriser</button><button class="btn" type="button" data-analytics-consent="denied">Refuser</button><a href="privacy.html">Détails</a></div>'
+      : '<div><strong id="analytics-consent-title">Optional analytics</strong><p>Visit statistics help me improve this site. No messages, form values or custom identifiers are sent.</p></div><div class="analytics-consent__actions"><button class="btn primary" type="button" data-analytics-consent="granted">Allow</button><button class="btn" type="button" data-analytics-consent="denied">Decline</button><a href="privacy.html">Details</a></div>';
+    const intro = document.querySelector(".about-hero--intro-first");
+    if (intro) {
+      prompt.classList.add("analytics-consent--inline");
+      intro.after(prompt);
+    } else {
+      document.body.append(prompt);
+    }
   }
 
   gtag("consent", "default", {

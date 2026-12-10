@@ -2874,7 +2874,32 @@ li[data-workbench-step-state="complete"]
 .analytics-consent__actions .btn { padding: .62rem .8rem; }
 .analytics-consent__actions a { padding: .4rem; font-size: .85rem; font-weight: 700; }
 
-@media (max-width: 680px) {
-  .analytics-consent { grid-template-columns: 1fr; }
-  .analytics-consent__actions { justify-content: flex-start; }
+.analytics-consent--inline {
+  position: static;
+  width: 100%;
+  margin-top: 1rem;
+  box-shadow: none;
+}
+
+@media (max-width: 760px) {
+  .analytics-consent {
+    grid-template-columns: 1fr;
+    gap: .4rem;
+    padding: .75rem;
+  }
+  .analytics-consent p { font-size: .875rem; line-height: 1.4; }
+  .analytics-consent__actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr auto;
+    gap: .35rem;
+  }
+  .analytics-consent__actions .btn,
+  .analytics-consent__actions a {
+    min-height: 44px;
+    padding: .4rem;
+    font-size: .875rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
 }
