@@ -53,13 +53,13 @@
 }
 
 .topbar.has-compact-nav nav a.nav-primary-action {
-  color: #ffffff;
+  color: var(--on-accent);
   border-color: transparent;
   background: linear-gradient(135deg, var(--accent), var(--accent2));
 }
 
 .topbar.has-compact-nav nav a.nav-primary-action:hover {
-  color: #ffffff;
+  color: var(--on-accent);
   box-shadow: 0 8px 18px rgba(37, 99, 235, 0.2);
 }
 
@@ -567,6 +567,10 @@
   :root:not([data-theme="light"]) .about-next-step--contact { --next-accent: #c4b5fd; }
 }
 
+@media(min-width:901px) {
+  .about-proof-grid--three { grid-template-columns: repeat(3,minmax(0,1fr)); }
+}
+
 @media(max-width:900px) {
   .about-hero { grid-template-columns: minmax(0,1.12fr) minmax(15rem,.88fr); gap: 2rem; }
   .about-hero h1 { font-size: clamp(2.65rem,6vw,4rem); }
@@ -578,6 +582,7 @@
 @media(max-width:760px) {
   .about-hero,.about-section-head { grid-template-columns: 1fr; }
   .about-portrait { max-width: 10rem; justify-self: start; order: -1; }
+  .about-hero--intro-first .about-portrait { order: 0; }
   .about-portrait img { aspect-ratio: 1; border-radius: 1.35rem; }
   .about-portrait figcaption { display: none; }
   .about-grid,.about-proof-grid,.about-foundation-grid,.about-places,.about-values { grid-template-columns: 1fr; }
@@ -606,6 +611,37 @@
   .about-timeline time { justify-self: start; }
   .about-timeline__body::before { top: .18rem; left: -2.07rem; }
   .about-timeline p { margin-top: .45rem; }
+}
+
+@media screen and (max-width:760px) {
+  .about-hero--intro-first {
+    grid-template-columns: minmax(0, 1fr) clamp(4rem, 18vw, 7rem);
+    grid-template-areas: "name portrait" "intro intro" "actions actions";
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .about-hero--intro-first > div { display: contents; }
+  .about-hero--intro-first h1 {
+    grid-area: name;
+    margin: 0;
+    font-size: clamp(2.15rem, 9.5vw, 3.4rem);
+  }
+  .about-hero--intro-first .about-portrait { grid-area: portrait; }
+  .about-hero--intro-first .about-lede { grid-area: intro; margin: 0; }
+  .about-hero--intro-first .about-actions {
+    grid-area: actions;
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0;
+  }
+  .about-hero--intro-first .about-actions .btn { width: auto; min-height: 44px; }
+
+  .about-section { padding-block: 2rem; }
+  .about-proof-grid, .about-foundation-grid { margin-top: 1rem; gap: .75rem; }
+  .about-proof { padding: 1rem; }
+  .about-proof__level { margin-bottom: .4rem; }
+  .about-proof p { margin: .5rem 0; }
 }
 
 @media(prefers-reduced-motion:reduce) {

@@ -16,97 +16,80 @@ document.addEventListener("DOMContentLoaded", () => {
     ? documentLanguage
     : "en";
 
-  /* =========================
-     TECHNICAL WORKBENCH COPY
-     Phase 4
-  ========================= */
-
   const workbenchScenarioSets = {
     en: {
       windows: {
-        statusReady: "Windows and software workflow ready",
-        statusRunning: "Running the Windows and software workflow...",
-        statusComplete: "Windows and software workflow complete",
-        result: "Working state restored",
-        linkLabel: "View IT Support Case Study",
+        label: "Windows and software",
+        result: "Why is this PC slow?",
+        linkLabel: "My Windows troubleshooting guide",
         href: "project-it-support-case-study.html",
         steps: [
-          "Issue reported",
-          "Windows and application checks performed",
-          "Root cause isolated",
-          "Working state restored"
+          "I ask which task slowed down and when it started.",
+          "I check whether one app or the whole PC is slow.",
+          "I look at CPU, memory and disk use in Task Manager.",
+          "After a change, I ask the user to try the same task again."
         ]
       },
       network: {
-        statusReady: "Network and printer workflow ready",
-        statusRunning: "Running the network and printer workflow...",
-        statusComplete: "Network and printer workflow complete",
-        result: "Connection or printing restored",
-        linkLabel: "View Network & Printer Case Study",
+        label: "Shared printer",
+        result: "Who else can print?",
+        linkLabel: "See the printer example",
         href: "project-network-printer-case-study.html",
         steps: [
-          "Connectivity or printer problem reported",
-          "Connection, IP, DNS, driver, and queue checks performed",
-          "Fault isolated",
-          "Connection or printing restored"
+          "I ask whether a colleague can print to the same device.",
+          "If they can, I check the selected printer and the queue on this PC.",
+          "If nobody can print, I check the printer and its network connection.",
+          "I try a test page, then ask the user to print their document."
         ]
       },
       setup: {
-        statusReady: "Workstation and user setup workflow ready",
-        statusRunning: "Running the workstation and user setup workflow...",
-        statusComplete: "Workstation and user setup workflow complete",
-        result: "Workstation prepared for use",
-        linkLabel: "View Workstation Setup Case Study",
+        label: "New workstation",
+        result: "Is the computer ready for its user?",
+        linkLabel: "See my setup checklist",
         href: "project-workstation-user-setup.html",
         steps: [
-          "User or workstation requirement received",
-          "Windows, applications, account, and peripherals configured",
-          "Updates and security settings checked",
-          "Workstation prepared for use"
+          "I ask which apps, files and devices the person needs.",
+          "I check Windows updates, drivers and security settings.",
+          "I test the network, approved apps and printer.",
+          "I ask the user to sign in, open a file and save their work."
         ]
       }
     },
     fr: {
       windows: {
-        statusReady: "Processus Windows et logiciels prêt",
-        statusRunning: "Exécution du processus Windows et logiciels...",
-        statusComplete: "Processus Windows et logiciels terminé",
-        result: "Fonctionnement rétabli",
-        linkLabel: "Voir l’étude de cas en support informatique",
+        label: "Windows et logiciels",
+        result: "Pourquoi ce PC est-il lent ?",
+        linkLabel: "Voir mon guide de dépannage Windows",
         href: "project-it-support-case-study.html",
         steps: [
-          "Problème signalé",
-          "Vérifications de Windows et des applications",
-          "Cause principale isolée",
-          "Fonctionnement rétabli"
+          "Je demande quelle tâche prend plus de temps et depuis quand.",
+          "Je vérifie si une seule application ralentit ou si tout le poste est lent.",
+          "Dans le Gestionnaire des tâches, je regarde l’utilisation du processeur, de la mémoire et du disque.",
+          "Après chaque modification, je propose à la personne de refaire le même essai."
         ]
       },
       network: {
-        statusReady: "Processus réseau et imprimante prêt",
-        statusRunning: "Exécution du processus réseau et imprimante...",
-        statusComplete: "Processus réseau et imprimante terminé",
-        result: "Connexion ou impression rétablie",
-        linkLabel: "Voir l’étude réseau et imprimante",
+        label: "Imprimante partagée",
+        result: "Qui arrive encore à imprimer ?",
+        linkLabel: "Voir l’exemple de l’imprimante",
         href: "project-network-printer-case-study.html",
         steps: [
-          "Problème de connectivité ou d’impression signalé",
-          "Vérifications de la connexion, de l’IP, du DNS, du pilote et de la file d’attente",
-          "Défaillance isolée",
-          "Connexion ou impression rétablie"
+          "Je demande si un collègue peut imprimer sur la même imprimante.",
+          "Si oui, je vérifie l’imprimante sélectionnée et la file d’attente du poste.",
+          "Si personne n’y arrive, je vérifie l’imprimante et sa connexion au réseau.",
+          "J’imprime une page de test, puis je demande à la personne d’imprimer son document."
         ]
       },
       setup: {
-        statusReady: "Processus de configuration du poste et de l’utilisateur prêt",
-        statusRunning: "Exécution de la configuration du poste et de l’utilisateur...",
-        statusComplete: "Configuration du poste et de l’utilisateur terminée",
-        result: "Poste de travail prêt à l’emploi",
-        linkLabel: "Voir la configuration du poste",
+        label: "Nouveau poste",
+        result: "Le poste est-il prêt à l’emploi ?",
+        linkLabel: "Voir ma liste de vérifications",
         href: "project-workstation-user-setup.html",
         steps: [
-          "Besoin de l’utilisateur ou du poste reçu",
-          "Windows, applications, compte et périphériques configurés",
-          "Mises à jour et paramètres de sécurité vérifiés",
-          "Poste de travail prêt à l’emploi"
+          "Je demande à la personne quels logiciels, fichiers et appareils elle utilise.",
+          "Je vérifie les mises à jour de Windows, les pilotes et les paramètres de sécurité.",
+          "Je teste le réseau, les applications autorisées et l’imprimante.",
+          "Je propose à la personne de se connecter, d’ouvrir un fichier et d’enregistrer son travail."
         ]
       }
     }
@@ -318,14 +301,13 @@ document.addEventListener("DOMContentLoaded", () => {
         caseStudyLink.dataset.workbenchReveal = revealState;
 
         setWorkbenchProgress(scenario.steps.length, scenario.steps.length);
-        status.textContent = scenario.statusComplete;
         workbench.dataset.workbenchState = "complete";
         output.setAttribute("aria-busy", "false");
       }
 
       function activateWorkbenchScenario(
         scenarioKey,
-        { animate = true, announce = true } = {}
+        { animate = true } = {}
       ) {
         const scenario = workbenchScenarios[scenarioKey];
 
@@ -351,12 +333,10 @@ document.addEventListener("DOMContentLoaded", () => {
           String(shouldAnimate)
         );
 
-        status.textContent = announce && animate
-          ? scenario.statusRunning
-          : scenario.statusReady;
+        status.textContent = scenario.label;
 
         result.textContent = scenario.result;
-        result.hidden = shouldAnimate;
+        result.hidden = false;
         result.removeAttribute("data-workbench-reveal");
 
         caseStudyLink.textContent = scenario.linkLabel;
@@ -438,10 +418,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
       activateWorkbenchScenario(
         defaultScenario,
-        { animate: false, announce: false }
+        { animate: false }
       );
 
       controls.hidden = false;
+      copyCommandsButton.hidden = false;
 
       if (finePointer.matches) {
         workbench.addEventListener(
@@ -472,7 +453,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         activateWorkbenchScenario(
           activeScenario,
-          { animate: false, announce: false }
+          { animate: false }
         );
       };
 

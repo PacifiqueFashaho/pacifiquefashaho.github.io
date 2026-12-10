@@ -5,11 +5,11 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>Technology Projects | IT Support, Software &amp; Data | Pacifique Fashaho</title>
+  <title>Projects and case studies | Pacifique Fashaho</title>
 
   <meta
     name="description"
-    content="Explore Pacifique Fashaho’s evidence-led projects across IT support, software development, and data analytics, with transparent scope and deliverables."
+    content="Explore my network troubleshooting case study, sales dashboard, bilingual website, and automated reporting workflow with checks on AI-generated summaries."
   />
 
   <meta
@@ -37,12 +37,13 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/css/style.css" />
   <link rel="stylesheet" href="assets/css/pages.css" />
+  <link rel="stylesheet" href="assets/css/portfolio-projects.css" />
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Technology Projects | IT Support, Software &amp; Data | Pacifique Fashaho" />
+  <meta property="og:title" content="Projects and case studies | Pacifique Fashaho" />
   <meta
     property="og:description"
-    content="Explore evidence-led projects across IT support, software development, and data analytics."
+    content="Explore my network troubleshooting case study, sales dashboard, bilingual website, and automated reporting workflow with checks on AI-generated summaries."
   />
   <meta property="og:image" content="https://pacifiquefashaho.me/assets/images/social/projects.png" />
   <meta property="og:image:type" content="image/png" />
@@ -57,10 +58,10 @@
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Technology Projects | IT Support, Software &amp; Data | Pacifique Fashaho" />
+  <meta name="twitter:title" content="Projects and case studies | Pacifique Fashaho" />
   <meta
     name="twitter:description"
-    content="Explore evidence-led projects across IT support, software development, and data analytics."
+    content="Explore my network troubleshooting case study, sales dashboard, bilingual website, and automated reporting workflow with checks on AI-generated summaries."
   />
   <meta name="twitter:image" content="https://pacifiquefashaho.me/assets/images/social/projects.png" />
   <meta name="twitter:image:alt" content="Pacifique Fashaho projects page preview" />
@@ -85,10 +86,10 @@
   {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    "name": "Technology Projects | IT Support, Software and Data | Pacifique Fashaho",
+    "name": "Projects and case studies | Pacifique Fashaho",
     "url": "https://pacifiquefashaho.me/projects.html",
     "image": "https://pacifiquefashaho.me/assets/images/social/projects.png",
-    "description": "Evidence-led projects across IT support, software development, and data analytics, with transparent scope and deliverables.",
+    "description": "Explore my network troubleshooting case study, sales dashboard, bilingual website, and automated reporting workflow with checks on AI-generated summaries.",
     "inLanguage": "en",
     "isPartOf": {
       "@type": "WebSite",
@@ -214,21 +215,13 @@
     <section class="card reveal" aria-labelledby="projects-page-title">
       <div class="section-head">
         <div>
-          <p class="small">Primary IT support evidence with complementary technical work</p>
-
-          <h1 class="title" id="projects-page-title">
-            Technology Projects Across Support, Software &amp; Data
-          </h1>
-
-          <p class="summary">
-            Explore practical evidence across IT support, software development, and data analytics.
-            Every project identifies its scope, tools, deliverables, and evidence boundary.
-          </p>
+          <h1 class="title" id="projects-page-title">Projects</h1>
+          <p class="summary">I work in IT support, analyse data and build tools for reporting. Here’s how I approach a problem, from a printer that won’t respond to a figure I need to check in an AI draft.</p>
         </div>
 
         <div class="btns">
-          <a class="btn primary" href="project-ai-data-quality-workflow.html">
-            Explore Featured Evidence
+          <a class="btn primary" href="#project-filter-title">
+            Browse projects
           </a>
 
           <a
@@ -242,7 +235,7 @@
         </div>
       </div>
 
-      <div class="stats" aria-label="Projects summary">
+      <div class="stats projects-summary-stats" aria-label="Projects summary">
         <div class="stat">
           <span class="stat-num" data-target="8">8</span>
           <span class="label">Portfolio Projects</span>
@@ -250,7 +243,7 @@
 
         <div class="stat">
           <span class="stat-num" data-target="4">4</span>
-          <span class="label">Core Technology Pillars</span>
+          <span class="label">Areas of work</span>
         </div>
 
         <div class="stat">
@@ -269,7 +262,7 @@
         </div>
       </div>
 
-      <div class="project-filters" aria-label="Project category filters">
+      <div class="project-filters" role="group" aria-label="Project category filters">
         <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">
           All
         </button>
@@ -292,55 +285,41 @@
 
       </div>
 
-      <p class="project-empty small" id="projectEmpty" aria-live="polite" hidden>
-        No project is currently listed in this category.
-      </p>
-    </section>
-
-    <!-- Evidence note -->
-    <section class="card reveal" style="margin-top:16px;" aria-labelledby="evidence-note-title">
-      <div class="section-head">
-        <div>
-          <h2 id="evidence-note-title">How Project Results Are Presented</h2>
-          <p class="summary">
-            The figures below describe verifiable project scope and published deliverables.
-            Learning or simulated projects are identified clearly and are not presented as paid client work.
-          </p>
-        </div>
-      </div>
+      <p class="small" id="project-count" role="status" aria-atomic="true" data-one="project" data-many="projects"></p>
     </section>
 
     <!-- Featured Project -->
-    <section class="card reveal" style="margin-top:16px;" aria-labelledby="featured-project-title">
+    <section class="card reveal" style="margin-top:16px;" data-project-group aria-labelledby="featured-project-title">
       <div class="section-head">
         <div>
-          <h2 id="featured-project-title">Featured Project</h2>
-          <span class="small">A detailed example of evidence-first technical problem-solving</span>
+          <h2 id="featured-project-title">Featured Projects</h2>
         </div>
       </div>
 
       <article class="project featured-project-card" id="project-ai-data-quality-featured" data-category="ai-automation">
         <div class="project-top">
-          <div><h3>AI-Assisted Data Quality &amp; Reporting Workflow</h3><p class="small">Implemented Python, SQL, reporting, and controlled AI integration</p></div>
+          <div><h3>How I check an AI-assisted report</h3><p class="small">I gave my tool 900 requests. Why did only 840 appear in the report?</p></div>
           <div class="project-tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">OpenAI API</span><span class="tag">Automation</span></div>
         </div>
-        <div class="project-brief">
-          <div><span class="project-label">Problem</span><p>Operational records require repeatable validation, trustworthy metrics, usable reports, and safeguards around AI-assisted narrative drafting.</p></div>
-          <div><span class="project-label">Implementation</span><p>Built deterministic data generation, ordered validation, transactional SQLite analysis, Excel and HTML reporting, and structured AI claim controls.</p></div>
-          <div><span class="project-label">Verified result</span><p>Processed 900 synthetic records, reconciled 66 injected defect events and 10 SQL metrics, and passed 93 automated tests.</p></div>
-          <div><span class="project-label">Live AI evidence</span><p>A structured Responses API draft passed automated checks and received a separate recorded human approval.</p></div>
-          <div><span class="project-label">Evidence boundary</span><p>Self-directed project using fictional data; no client deployment, production AI use, enterprise scale, or measured organizational impact is claimed.</p></div>
-        </div>
-        <div class="project-actions"><a class="pbtn primary" href="project-ai-data-quality-workflow.html">View Full Case Study</a><a class="pbtn" href="assets/data/ai-data-quality-workflow/evidence-manifest.json">Inspect Evidence Manifest</a><a class="pbtn" href="portfolio.html#skills">Review Related Capabilities</a></div>
+        <div class="project-actions"><a class="pbtn primary" href="project-ai-data-quality-workflow.html">View Full Case Study</a><a class="pbtn" href="assets/data/ai-data-quality-workflow/evidence-manifest.json">See the test files</a><a class="pbtn" href="portfolio.html#skills">Review Related Capabilities</a></div>
+        <details class="project-details">
+          <summary>How I check the figures</summary>
+          <div class="project-brief">
+            <div><span class="project-label">My question</span><p>If I ask AI to summarise a report, can I trace each number back to the original records?</p></div>
+            <div><span class="project-label">What I built</span><p>I used Python to check each request and SQL to calculate the figures for the Excel and HTML reports.</p></div>
+            <div><span class="project-label">The missing 60</span><p>The tool logged the 60 requests that failed the checks separately. I could account for all 900 before reviewing the draft.</p></div>
+            <div><span class="project-label">Reviewing the draft</span><p>I checked the figures in the AI draft against the SQL results. The draft also went through a separate human review.</p></div>
+            <div><span class="project-label">Project context</span><p>I created fictional requests for this personal project. The test suite passed all 93 checks.</p></div>
+          </div>
+        </details>
       </article>
 
       <article class="project featured-project-card" id="project-it-support-featured" data-category="it-support" style="margin-top:16px;">
         <div class="project-top">
           <div>
-            <h3>Workstation Setup &amp; Troubleshooting Workflow</h3>
+            <h3>How I troubleshoot a Windows workstation</h3>
             <p class="small">
-              A representative method based on recurring support tasks involving Windows, hardware,
-              software, printers, network connectivity, validation, and user documentation.
+              I start by asking what the person was trying to do and what happened instead.
             </p>
           </div>
 
@@ -349,54 +328,6 @@
             <span class="tag">Hardware</span>
             <span class="tag">Printers</span>
             <span class="tag">Networking</span>
-          </div>
-        </div>
-
-        <div class="project-preview">
-          <img
-            src="assets/images/projects/it-support-workflow.svg"
-            alt="Eight-stage representative workstation setup and troubleshooting workflow"
-            loading="lazy"
-            decoding="async"
-            width="1400"
-            height="900"
-          />
-        </div>
-
-        <div class="project-brief">
-          <div>
-            <span class="project-label">Problem</span>
-            <p>
-              Workstation symptoms can affect Windows performance, hardware, printing, connectivity, and essential user tasks.
-            </p>
-          </div>
-
-          <div>
-            <span class="project-label">Tools</span>
-            <p>
-              Windows utilities, hardware inspection, printer checks, IP and DNS diagnostics, and support documentation.
-            </p>
-          </div>
-
-          <div>
-            <span class="project-label">Method</span>
-            <p>
-              Documented a reusable eight-stage sequence from issue intake and data protection through validation and handoff.
-            </p>
-          </div>
-
-          <div>
-            <span class="project-label">Evidence boundary</span>
-            <p>
-              The workflow represents verified support capabilities without claiming one client incident, SLA, or guaranteed result.
-            </p>
-          </div>
-
-          <div>
-            <span class="project-label">Published evidence</span>
-            <p>
-              1 detailed case-study page, 4 workflow areas, 8 method stages, and 6 example validation checks.
-            </p>
           </div>
         </div>
 
@@ -413,15 +344,65 @@
             View Support Credentials
           </a>
         </div>
+        <details class="project-details">
+          <summary>My troubleshooting steps</summary>
+          <div class="project-preview">
+            <img
+              src="assets/images/projects/it-support-workflow.svg"
+              alt="Eight-stage representative workstation setup and troubleshooting workflow"
+              loading="lazy"
+              decoding="async"
+              width="1400"
+              height="900"
+            />
+          </div>
+
+          <div class="project-brief">
+            <div>
+              <span class="project-label">First questions</span>
+              <p>
+                Is one application slow, or is the whole computer affected? Can the person still work?
+              </p>
+            </div>
+
+            <div>
+              <span class="project-label">What I check</span>
+              <p>
+                Depending on the symptoms, I check Windows, the hardware, the printer or the network connection.
+              </p>
+            </div>
+
+            <div>
+              <span class="project-label">My approach</span>
+              <p>
+                I protect the person’s files before making changes and keep track of what I try.
+              </p>
+            </div>
+
+            <div>
+              <span class="project-label">Final check</span>
+              <p>
+                I ask the person to try the original task again. That tells me whether they can get back to work.
+              </p>
+            </div>
+
+            <div>
+              <span class="project-label">About this example</span>
+              <p>
+                I put recurring support tasks into an eight-step guide. It describes my approach across different situations.
+              </p>
+            </div>
+          </div>
+        </details>
       </article>
     </section>
 
     <!-- All Projects -->
-    <section class="card reveal" style="margin-top:16px;" aria-labelledby="all-projects-title">
+    <section class="card reveal" style="margin-top:16px;" data-project-group aria-labelledby="all-projects-title">
       <div class="section-head">
         <div>
-          <h2 id="all-projects-title">All Projects</h2>
-          <span class="small">Practical work organized by problem, tools, actions, evidence, and result</span>
+          <h2 id="all-projects-title">More projects</h2>
+          <span class="small">Open a project for the full story or expand its details for a quick overview.</span>
         </div>
       </div>
 
@@ -430,8 +411,8 @@
         <article class="project" id="project-network-printer-workflow" data-category="it-support">
           <div class="project-top">
             <div>
-              <h3>Network Connectivity &amp; Shared Printer Troubleshooting</h3>
-              <p class="small">Representative IT Support Workflow</p>
+              <h3>When a shared printer stops printing</h3>
+              <p class="small">Troubleshooting example</p>
             </div>
 
             <div class="project-tags">
@@ -442,35 +423,7 @@
             </div>
           </div>
 
-          <div class="project-brief">
-            <div>
-              <span class="project-label">Problem</span>
-              <p>
-                A user cannot reach expected network services, discover a shared printer, or complete a print job.
-              </p>
-            </div>
-
-            <div>
-              <span class="project-label">Tools</span>
-              <p>
-                Adapter checks, ipconfig, ping, nslookup, printer queue, Print Spooler, driver, and test page.
-              </p>
-            </div>
-
-            <div>
-              <span class="project-label">Method</span>
-              <p>
-                Separates physical, local network, upstream, DNS, shared-access, and Windows printing layers.
-              </p>
-            </div>
-
-            <div>
-              <span class="project-label">Evidence boundary</span>
-              <p>
-                A representative workflow, not a claim about one client, ticket, private network, or guaranteed resolution.
-              </p>
-            </div>
-          </div>
+          <p>“Can anyone else print?” The answer tells me whether to start with one computer or the shared printer.</p>
 
           <div class="project-actions">
             <a class="pbtn primary" href="project-network-printer-case-study.html">
@@ -489,9 +442,37 @@
           <details class="project-details">
             <summary>View project details</summary>
             <div class="project-detail-body">
+              <div class="project-brief">
+                <div>
+                  <span class="project-label">Problem</span>
+                  <p>
+                    Someone sends a document to the printer. Nothing comes out.
+                  </p>
+                </div>
+
+                <div>
+                  <span class="project-label">Tools</span>
+                  <p>
+                    Adapter checks, ipconfig, ping, nslookup, printer queue, Print Spooler, driver, and test page.
+                  </p>
+                </div>
+
+                <div>
+                  <span class="project-label">Method</span>
+                  <p>
+                    If others can print, I check the selected printer and queue on that computer. Otherwise, I check what everyone shares.
+                  </p>
+                </div>
+
+                <div>
+                  <span class="project-label">Context</span>
+                  <p>
+                    I use a sample situation so I can explain the steps without sharing a customer’s details.
+                  </p>
+                </div>
+              </div>
               <p>
-                Eight diagnostic stages connect symptom intake, network-layer tests, printer checks,
-                validation, documentation, and five clear escalation triggers.
+                My checklist includes what to record if I need to pass the issue on.
               </p>
             </div>
           </details>
@@ -501,7 +482,7 @@
         <article class="project" id="project-workstation-user-setup" data-category="it-support">
           <div class="project-top">
             <div>
-              <h3>New Workstation &amp; User Setup</h3>
+              <h3>Getting a new computer ready</h3>
               <p class="small">Practical IT Support Checklist</p>
             </div>
 
@@ -513,35 +494,7 @@
             </div>
           </div>
 
-          <div class="project-brief">
-            <div>
-              <span class="project-label">Objective</span>
-              <p>
-                Prepare a Windows workstation, validate essential functions, orient the user, and document handover.
-              </p>
-            </div>
-
-            <div>
-              <span class="project-label">Checks</span>
-              <p>
-                Updates, drivers, approved applications, security, network, printer, folders, and backup location.
-              </p>
-            </div>
-
-            <div>
-              <span class="project-label">Method</span>
-              <p>
-                Eight stages move from requirements and inspection through acceptance testing and user orientation.
-              </p>
-            </div>
-
-            <div>
-              <span class="project-label">Evidence boundary</span>
-              <p>
-                No enterprise deployment, Active Directory, Intune, Group Policy, domain, or client claim.
-              </p>
-            </div>
-          </div>
+          <p>Before handing over a computer, I check whether the person can open their apps, print and find their files.</p>
 
           <div class="project-actions">
             <a class="pbtn primary" href="project-workstation-user-setup.html">
@@ -560,9 +513,37 @@
           <details class="project-details">
             <summary>View project details</summary>
             <div class="project-detail-body">
+              <div class="project-brief">
+                <div>
+                  <span class="project-label">Objective</span>
+                  <p>
+                    Prepare a Windows workstation, validate essential functions, orient the user, and document handover.
+                  </p>
+                </div>
+
+                <div>
+                  <span class="project-label">Checks</span>
+                  <p>
+                    Updates, drivers, approved applications, security, network, printer, folders, and backup location.
+                  </p>
+                </div>
+
+                <div>
+                  <span class="project-label">Method</span>
+                  <p>
+                    I start with the person’s needs and finish by walking them through the tasks they’ll do each day.
+                  </p>
+                </div>
+
+                <div>
+                  <span class="project-label">Scope</span>
+                  <p>
+                    This checklist covers a single Windows workstation.
+                  </p>
+                </div>
+              </div>
               <p>
-                The checklist demonstrates practical local workstation preparation, six acceptance areas,
-                user handover, documentation, privacy safeguards, and escalation boundaries.
+                I use six groups of checks to record what works and what still needs attention.
               </p>
             </div>
           </details>
@@ -592,42 +573,7 @@
 />
           </div>
 
-          <div class="project-brief">
-            <div>
-              <span class="project-label">Problem</span>
-              <p>
-                Sales information needed to be summarized quickly for review and reporting.
-              </p>
-            </div>
-
-            <div>
-              <span class="project-label">Tools</span>
-              <p>
-                Excel, charts, KPI cards, GitHub.
-              </p>
-            </div>
-
-            <div>
-              <span class="project-label">What I did</span>
-              <p>
-                Built a dashboard structure with performance indicators and visual summaries.
-              </p>
-            </div>
-
-            <div>
-              <span class="project-label">Result</span>
-              <p>
-                A dashboard that makes sales performance easier to understand and share.
-              </p>
-            </div>
-
-            <div>
-              <span class="project-label">Published evidence</span>
-              <p>
-                4 accessible deliverables: case-study page, repository, PDF dashboard, and Excel workbook.
-              </p>
-            </div>
-          </div>
+          <p>I built an Excel dashboard with sample sales data so I could compare trends without reading every row.</p>
 
           <div class="project-actions">
             <a class="pbtn primary" href="project-sales-dashboard.html">
@@ -651,8 +597,44 @@
           <details class="project-details">
             <summary>View project details</summary>
             <div class="project-detail-body">
+              <div class="project-brief">
+                <div>
+                  <span class="project-label">Problem</span>
+                  <p>
+                    I wanted to see the main sales figures and trends on one screen.
+                  </p>
+                </div>
+
+                <div>
+                  <span class="project-label">Tools</span>
+                  <p>
+                    Excel, charts, KPI cards, GitHub.
+                  </p>
+                </div>
+
+                <div>
+                  <span class="project-label">What I did</span>
+                  <p>
+                    I placed the key figures alongside charts so I could compare them at a glance.
+                  </p>
+                </div>
+
+                <div>
+                  <span class="project-label">Result</span>
+                  <p>
+                    You can open the PDF for a quick look or explore the Excel workbook yourself.
+                  </p>
+                </div>
+
+                <div>
+                  <span class="project-label">Project context</span>
+                  <p>
+                    I used sample data to practise designing a dashboard.
+                  </p>
+                </div>
+              </div>
               <p>
-                This project demonstrates dashboard structure, KPI thinking, reporting layout, and professional project publishing through GitHub.
+                I published the workbook and a PDF preview on GitHub.
               </p>
             </div>
           </details>
@@ -661,7 +643,7 @@
         <!-- Portfolio Website -->
         <article class="project" id="project-portfolio" data-category="software-development">
           <div class="project-top">
-            <h3>Personal Portfolio Website</h3>
+            <h3>My bilingual portfolio</h3>
 
             <div class="project-tags">
               <span class="tag">HTML</span>
@@ -682,42 +664,7 @@
 />
           </div>
 
-          <div class="project-brief">
-            <div>
-              <span class="project-label">Problem</span>
-              <p>
-                My skills, experience, certifications, and projects needed one professional online presence.
-              </p>
-            </div>
-
-            <div>
-              <span class="project-label">Tools</span>
-              <p>
-                HTML, CSS, JavaScript, Git, GitHub Pages.
-              </p>
-            </div>
-
-            <div>
-              <span class="project-label">What I did</span>
-              <p>
-                Built a responsive multi-page portfolio with animations, filters, dark mode, and SEO metadata.
-              </p>
-            </div>
-
-            <div>
-              <span class="project-label">Result</span>
-              <p>
-                A maintainable professional portfolio that showcases my technical profile and work.
-              </p>
-            </div>
-
-            <div>
-              <span class="project-label">Measurable scope</span>
-              <p>
-                34 validated public routes across English and French, 2 visual themes, 4 project filters, and 1 responsive codebase published with GitHub Pages.
-              </p>
-            </div>
-          </div>
+          <p>Try switching languages on this page. I built the site so you can keep exploring the same project in English or French.</p>
 
           <div class="project-actions">
             <a class="pbtn primary" href="project-portfolio-case-study.html">
@@ -745,8 +692,44 @@
           <details class="project-details">
             <summary>View project details</summary>
             <div class="project-detail-body">
+              <div class="project-brief">
+                <div>
+                  <span class="project-label">Problem</span>
+                  <p>
+                    I wanted room to explain the decisions behind the projects on my CV.
+                  </p>
+                </div>
+
+                <div>
+                  <span class="project-label">Tools</span>
+                  <p>
+                    HTML, CSS, JavaScript, Git, GitHub Pages.
+                  </p>
+                </div>
+
+                <div>
+                  <span class="project-label">What I did</span>
+                  <p>
+                    I paired each case study with its translation and shared the styles and scripts across both versions.
+                  </p>
+                </div>
+
+                <div>
+                  <span class="project-label">Result</span>
+                  <p>
+                    You can change languages on a case study and return to the homepage for the matching CV.
+                  </p>
+                </div>
+
+                <div>
+                  <span class="project-label">How I test it</span>
+                  <p>
+                    I try the language switch on a phone-sized screen and check which PDF downloads.
+                  </p>
+                </div>
+              </div>
               <p>
-                The portfolio includes structured navigation, dedicated project and certification pages, accessibility improvements, responsive layout, theme switching, project filtering, and professional metadata.
+                I also check the keyboard navigation, project filters and links before publishing.
               </p>
             </div>
           </details>
@@ -755,7 +738,7 @@
         <!-- Google Data Analytics Practice -->
         <article class="project" id="project-google-analytics-case-study" data-category="data-analytics">
           <div class="project-top">
-            <h3>Data Cleaning &amp; Reporting Case Study</h3>
+            <h3>Cleaning data before I write a report</h3>
 
             <div class="project-tags">
               <span class="tag">SQL</span>
@@ -776,42 +759,7 @@
 />
           </div>
 
-          <div class="project-brief">
-            <div>
-              <span class="project-label">Problem</span>
-              <p>
-                Raw data becomes valuable only when cleaned, analyzed, and communicated clearly.
-              </p>
-            </div>
-
-            <div>
-              <span class="project-label">Tools</span>
-              <p>
-                SQL, Excel, Google Sheets, data cleaning workflow, visualization concepts.
-              </p>
-            </div>
-
-            <div>
-              <span class="project-label">What I did</span>
-              <p>
-                Applied a structured workflow to profile, clean, validate, analyze, and communicate data.
-              </p>
-            </div>
-
-            <div>
-              <span class="project-label">Result</span>
-              <p>
-                Created a transparent method for converting inconsistent records into a validated, report-ready structure.
-              </p>
-            </div>
-
-            <div>
-              <span class="project-label">Measurable scope</span>
-              <p>
-                7 data-quality issue types, 6 analytics stages, and 6 validation checks documented in the detailed case study.
-              </p>
-            </div>
-          </div>
+          <p>In this exercise, I look for missing values and duplicates before deciding which records to use.</p>
           <div class="project-actions">
             <a class="pbtn primary" href="project-data-cleaning-case-study.html">
               View Data Cleaning Case Study
@@ -843,8 +791,44 @@
           <details class="project-details">
             <summary>View project details</summary>
             <div class="project-detail-body">
+              <div class="project-brief">
+                <div>
+                  <span class="project-label">Problem</span>
+                  <p>
+                    An incomplete record or a duplicate can change the totals in a report.
+                  </p>
+                </div>
+
+                <div>
+                  <span class="project-label">Tools</span>
+                  <p>
+                    SQL, Excel, Google Sheets, data cleaning workflow, visualization concepts.
+                  </p>
+                </div>
+
+                <div>
+                  <span class="project-label">What I did</span>
+                  <p>
+                    I reviewed the records, documented the cleaning rules and checked the results before analysis.
+                  </p>
+                </div>
+
+                <div>
+                  <span class="project-label">Result</span>
+                  <p>
+                    I can explain which records I changed and why.
+                  </p>
+                </div>
+
+                <div>
+                  <span class="project-label">In the example</span>
+                  <p>
+                    I cover seven types of data issues and six checks to run before reporting.
+                  </p>
+                </div>
+              </div>
               <p>
-                This representative practice case documents data profiling, cleaning rules, validation controls, analysis preparation, reporting outputs, and ethical limitations.
+                I used simulated data for this practice case.
               </p>
             </div>
           </details>
@@ -853,7 +837,7 @@
         <!-- KoBoToolbox / ODK -->
         <article class="project" id="project-field-data-workflow" data-category="data-analytics">
           <div class="project-top">
-            <h3>KoBoToolbox / ODK Field Data Support</h3>
+            <h3>Supporting field teams with KoBoToolbox and ODK</h3>
 
             <div class="project-tags">
               <span class="tag">KoBoToolbox</span>
@@ -874,42 +858,7 @@
 />
           </div>
 
-          <div class="project-brief">
-            <div>
-              <span class="project-label">Problem</span>
-              <p>
-                Field teams need dependable mobile data collection, device setup, connectivity support, and quality checks.
-              </p>
-            </div>
-
-            <div>
-              <span class="project-label">Tools</span>
-              <p>
-                KoBoToolbox, ODK, tablets, Excel, Google Sheets, data validation.
-              </p>
-            </div>
-
-            <div>
-              <span class="project-label">What I did</span>
-              <p>
-                Collected digital field data, configured mobile devices, supported field teams, and checked dataset quality.
-              </p>
-            </div>
-
-            <div>
-              <span class="project-label">Result</span>
-              <p>
-                Cleaner field datasets and stronger technical continuity during data collection activities.
-              </p>
-            </div>
-
-            <div>
-              <span class="project-label">Documented scope</span>
-              <p>
-                5 workflow areas covered: form use, mobile-device setup, field-team support, validation, and reporting preparation.
-              </p>
-            </div>
-          </div>
+          <p>I helped field teams set up tablets, check survey forms and sync their responses.</p>
 
           <div class="project-actions">
             <a class="pbtn primary" href="portfolio.html#experience">
@@ -924,8 +873,44 @@
           <details class="project-details">
             <summary>View project details</summary>
             <div class="project-detail-body">
+              <div class="project-brief">
+                <div>
+                  <span class="project-label">Problem</span>
+                  <p>
+                    Teams needed to collect responses on tablets and check them before preparing reports.
+                  </p>
+                </div>
+
+                <div>
+                  <span class="project-label">Tools</span>
+                  <p>
+                    KoBoToolbox, ODK, tablets, Excel, Google Sheets, data validation.
+                  </p>
+                </div>
+
+                <div>
+                  <span class="project-label">What I did</span>
+                  <p>
+                    I configured devices, collected responses and helped colleagues with technical issues in the field.
+                  </p>
+                </div>
+
+                <div>
+                  <span class="project-label">Before reporting</span>
+                  <p>
+                    I checked for missing information in the records before preparing the data for reporting.
+                  </p>
+                </div>
+
+                <div>
+                  <span class="project-label">Experience</span>
+                  <p>
+                    My portfolio describes the fieldwork and technical support behind this example.
+                  </p>
+                </div>
+              </div>
               <p>
-                This project is based on practical field data collection and technical support experience using mobile data collection tools.
+                I describe the work here without publishing individual survey responses.
               </p>
             </div>
           </details>
@@ -933,14 +918,25 @@
       </div>
     </section>
 
+    <!-- Evidence note -->
+    <section class="card reveal" style="margin-top:16px;" aria-labelledby="evidence-note-title">
+      <div class="section-head">
+        <div>
+          <h2 id="evidence-note-title">About these examples</h2>
+          <p class="summary">
+            Some examples come from my day-to-day work. For personal projects and exercises, I explain when I’ve used sample data and what I tested.
+          </p>
+        </div>
+      </div>
+    </section>
+
     <!-- Project Development Roadmap -->
     <section class="card reveal" style="margin-top:16px;" aria-labelledby="project-roadmap-title">
       <div class="section-head">
         <div>
-          <h2 id="project-roadmap-title">Project Development Roadmap</h2>
+          <h2 id="project-roadmap-title">What I’m working on next</h2>
           <p class="summary">
-            I am continuing to improve this portfolio by adding deeper project documentation,
-            screenshots, source files, and case studies.
+            I want to make it easier to follow my work, especially if you’d like to try a check or explore a file yourself.
           </p>
         </div>
       </div>
@@ -950,13 +946,13 @@
           <div class="skill-top">
             <div class="skill-ico" aria-hidden="true">&#x1F6E0;&#xFE0F;</div>
             <div>
-              <strong>More IT Support Documentation</strong>
+              <strong>IT support guides</strong>
               <div class="small">Workflows, checklists, and troubleshooting examples</div>
             </div>
           </div>
 
           <p class="small">
-            I will document practical workflows for workstation setup, printer support, networking, and user assistance.
+            I plan to add examples that explain how I decide what to check next.
           </p>
         </article>
 
@@ -964,13 +960,13 @@
           <div class="skill-top">
             <div class="skill-ico" aria-hidden="true">&#x1F4CA;</div>
             <div>
-              <strong>Complementary Data Projects</strong>
+              <strong>Data analysis</strong>
               <div class="small">Dashboards, cleaning workflows, and analytics cases</div>
             </div>
           </div>
 
           <p class="small">
-            I plan to publish more data projects using Excel, SQL, Python, and dashboard screenshots.
+            I’d like to show more of the steps between a raw spreadsheet and a finished dashboard.
           </p>
         </article>
 
@@ -984,7 +980,7 @@
           </div>
 
           <p class="small">
-            I will add safe, non-sensitive examples of field data collection and quality control workflows.
+            I plan to show how I check a survey form using fictional responses.
           </p>
         </article>
 
@@ -998,7 +994,7 @@
           </div>
 
           <p class="small">
-            This portfolio itself is an active project where I improve layout, code quality, and user experience.
+            As I add projects, I keep checking how the site reads on small screens in both languages.
           </p>
         </article>
       </div>
@@ -1010,8 +1006,7 @@
         <div>
           <h2 id="projects-cta-title">Interested in Working Together?</h2>
           <p class="summary">
-            I can support organizations with workstation troubleshooting, user support, data cleaning,
-            dashboards, reporting, and field data tools. I am open to remote and on-site opportunities.
+            If you need help with IT support, field data collection or reporting, tell me what you’re trying to do and where you’re stuck. I’m open to remote and on-site work.
           </p>
         </div>
 
@@ -1036,7 +1031,7 @@
   <footer class="site-footer">
     <div class="wrap">
       <div class="site-footer__lead">
-        <div><a class="site-footer__brand" href="index.html" aria-label="Pacifique Fashaho homepage"><span class="dot" aria-hidden="true"></span><span><strong>Pacifique Fashaho</strong><small>Computer Science Professional</small></span></a><p class="site-footer__summary">Specializing in software engineering, IT systems, data analytics, and technical problem-solving through practical, evidence-led work.</p></div>
+        <div><a class="site-footer__brand" href="index.html" aria-label="Pacifique Fashaho homepage"><span class="dot" aria-hidden="true"></span><span><strong>Pacifique Fashaho</strong><small>IT Professional</small></span></a><p class="site-footer__summary">Specializing in software engineering, IT systems, data analytics, and technical problem-solving through practical, evidence-led work.</p></div>
         <div class="site-footer__actions" aria-label="Recruiter actions"><a class="btn primary" href="portfolio.html#contact">Contact Pacifique</a><a class="btn" href="Pacifique_Fashaho_CV.pdf" target="_blank" rel="noreferrer noopener">View Resume</a></div>
       </div>
       <div class="site-footer__links">

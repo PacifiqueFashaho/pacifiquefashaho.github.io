@@ -1484,16 +1484,17 @@ def validate_project_catalog(errors: list[str]) -> None:
         )
 
     validate_stat("Portfolio Projects", project_count)
-    validate_stat("Core Technology Pillars", len(set(project_categories)))
+    validate_stat("Areas of work", len(set(project_categories)))
     validate_stat("Detailed Case Studies", len(DETAILED_CASE_STUDY_PAGES))
 
     portfolio_first_sections = {
         "portfolio.html": (
             'href="#selected-work"',
             'id="selected-work"',
-            "AI-Assisted Data Quality &amp; Reporting Workflow",
+            "How I check an AI-assisted report",
             'href="project-ai-data-quality-workflow.html"',
-            "Data Cleaning &amp; Reporting",
+            "Are these records really duplicates?",
+            'href="project-data-cleaning-case-study.html#comparison"',
             'href="project-it-support-case-study.html"',
             "Artificial Intelligence",
             "Automation &amp; Programming",
@@ -1502,9 +1503,10 @@ def validate_project_catalog(errors: list[str]) -> None:
         "fr/portfolio.html": (
             'href="#selected-work"',
             'id="selected-work"',
-            "Workflow de qualité des données et de reporting assisté par l’IA",
+            "Comment je vérifie un rapport rédigé avec l’IA",
             'href="project-ai-data-quality-workflow.html"',
-            "Nettoyage des données et reporting",
+            "Ces lignes sont-elles vraiment des doublons ?",
+            'href="project-data-cleaning-case-study.html#comparison"',
             'href="project-it-support-case-study.html"',
             "Intelligence artificielle",
             "Automatisation et programmation",
@@ -2004,8 +2006,8 @@ def validate_contact_form_recovery(errors: list[str]) -> None:
 
         add_error(
             errors,
-            "novalidate" in source,
-            f"{page}: contact form must use the accessible custom validation flow",
+            not re.search(r"<form\b[^>]*\bnovalidate\b", source, re.I),
+            f"{page}: keep browser validation available without JavaScript",
         )
         for field_id in field_ids:
             error_id = f"{field_id}Error"
@@ -2024,6 +2026,7 @@ def validate_contact_form_recovery(errors: list[str]) -> None:
     if script is not None:
         for required_marker in (
             'setAttribute("aria-invalid"',
+            "contactForm.noValidate = true",
             "invalidFields[0].focus()",
             "errorsFound(invalidFields.length)",
             'addEventListener("blur"',
@@ -2172,15 +2175,29 @@ def validate_global_professional_identity(errors: list[str]) -> None:
         source = read_text(page, errors)
         if source is None:
             continue
+        if page in ("index.html", "fr/index.html"):
+            footer_intro = re.search(
+                r'<a class="site-footer__brand"[^>]*>(.*?)</a>\s*'
+                r'<p class="site-footer__summary">([^<]+)</p>',
+                source,
+                re.DOTALL,
+            )
+            add_error(
+                errors,
+                bool(footer_intro and "<strong>Pacifique Fashaho</strong>" in footer_intro[1]
+                     and "<small>" not in footer_intro[1] and footer_intro[2].strip()),
+                f"{page}: expected the homepage footer to introduce Pacifique by name and summary",
+            )
+            continue
         expected_label = (
             "Professionnel de l’informatique</small>"
             if page.startswith("fr/")
-            else "Computer Science Professional</small>"
+            else "IT Professional</small>"
         )
         add_error(
             errors,
             expected_label in source and not any(label in source for label in legacy_labels),
-            f"{page}: global Computer Science professional identity is inconsistent",
+            f"{page}: footer professional title is inconsistent",
         )
 
 

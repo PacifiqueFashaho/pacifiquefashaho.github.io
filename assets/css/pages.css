@@ -1,8 +1,4 @@
-/* =========================================================
-   Pacifique Fashaho Portfolio
-   Page-Specific Stylesheet
-   File: assets/css/pages.css
-========================================================= */
+/* Page-specific styles */
 
 /* =========================
    1. PAGE HERO IMPROVEMENTS
@@ -629,7 +625,7 @@
 .hero-profile-strip {
   grid-column: 1 / -1;
   display: grid;
-  grid-template-columns: 1.25fr 0.8fr 1fr;
+  grid-template-columns: 1.25fr 1fr;
   gap: 1px;
   overflow: hidden;
   border: 1px solid var(--line);
@@ -2793,13 +2789,13 @@
 }
 
 .topbar.has-compact-nav nav a.nav-primary-action {
-  color: #ffffff;
+  color: var(--on-accent);
   border-color: transparent;
   background: linear-gradient(135deg, var(--accent), var(--accent2));
 }
 
 .topbar.has-compact-nav nav a.nav-primary-action:hover {
-  color: #ffffff;
+  color: var(--on-accent);
   box-shadow: 0 8px 18px rgba(37, 99, 235, 0.2);
 }
 
@@ -3163,3 +3159,5 @@
     text-decoration: none !important;
   }
 }
+
+.certifications-page .cert[id] { scroll-margin-top: 116px; }
