@@ -69,21 +69,26 @@ function renderCourses(credential, language, common) {
   return `<details class="credential-course-list"><summary>${escapeHtml(localized(credential.courseSummary, language))}</summary><ol>${items}</ol></details>`;
 }
 
+function renderSkillDetails(credential, language, common) {
+  const skills = localized(credential.skills, language).map((skill) => `<li>${escapeHtml(skill)}</li>`).join("");
+  const listClass = credential.featured ? "credential-skill-list" : "credential-card-skills";
+  const label = credential.evidence?.length ? common.skillsAndExamples : common.skillsCovered;
+  return `<details class="credential-details"><summary>${escapeHtml(label)}</summary><ul class="${listClass}" aria-label="${escapeHtml(common.skillsAria)}">${skills}</ul>${renderEvidence(credential, language, common)}</details>`;
+}
+
 function renderFeatured(credential, language, page) {
   const common = page.common;
-  const skills = localized(credential.skills, language).map((skill) => `<li>${escapeHtml(skill)}</li>`).join("");
   const boundary = credential.boundary ? `<p class="small">${escapeHtml(localized(credential.boundary, language))}</p>` : "";
   return `    <section class="card reveal featured-credential" style="margin-top:16px;" aria-labelledby="${escapeHtml(credential.anchor)}">
       <div class="section-head"><div><p class="small">${escapeHtml(localized(credential.eyebrow, language))}</p><h2 id="${escapeHtml(credential.anchor)}">${escapeHtml(credential.officialTitle)}</h2><span class="small">${escapeHtml(localized(credential.meta, language))}</span></div><span class="credential-priority">${escapeHtml(localized(credential.priority, language))}</span></div>
-      <article class="cert featured" data-featured-label="${escapeHtml(common.featuredBadge)}">${renderLogo(credential, language, page)}<div class="meta"><h3>${escapeHtml(common.scopeHeading)}</h3><div class="small">${escapeHtml(localized(credential.summary, language))}</div><ul class="credential-skill-list" aria-label="${escapeHtml(common.skillsAria)}">${skills}</ul>${boundary}${renderEvidence(credential, language, common)}${renderCredentialActions(credential, language, page, common)}</div></article>
+      <article class="cert featured" data-featured-label="${escapeHtml(common.featuredBadge)}">${renderLogo(credential, language, page)}<div class="meta"><h3>${escapeHtml(common.scopeHeading)}</h3><div class="small">${escapeHtml(localized(credential.summary, language))}</div>${boundary}${renderSkillDetails(credential, language, common)}${renderCredentialActions(credential, language, page, common)}</div></article>
       ${renderCourses(credential, language, common)}
     </section>`;
 }
 
 function renderCatalogCard(credential, language, page) {
   const common = page.common;
-  const skills = localized(credential.skills, language).map((skill) => `<li>${escapeHtml(skill)}</li>`).join("");
-  return `<article class="cert">${renderLogo(credential, language, page)}<div class="meta"><h3>${escapeHtml(localized(credential.title, language))}</h3><div class="small">${escapeHtml(localized(credential.meta, language))}</div><ul class="credential-card-skills">${skills}</ul><p class="small">${escapeHtml(localized(credential.summary, language))}</p>${renderEvidence(credential, language, common)}${renderCredentialActions(credential, language, page, common)}</div></article>`;
+  return `<article class="cert" id="${escapeHtml(credential.id)}">${renderLogo(credential, language, page)}<div class="meta"><h3>${escapeHtml(localized(credential.title, language))}</h3><div class="small">${escapeHtml(localized(credential.meta, language))}</div><p class="small">${escapeHtml(localized(credential.summary, language))}</p>${renderSkillDetails(credential, language, common)}${renderCredentialActions(credential, language, page, common)}</div></article>`;
 }
 
 function renderGroup(group, language, page) {
@@ -102,16 +107,14 @@ function renderMain(language) {
     ...featured.map((credential) => ({href: `#${credential.anchor}`, label: `${credential.issuer} IT`})),
     ...groups.map((group) => ({href: `#${group.anchor[language]}`, label: group.navigation[language]}))
   ].map((item) => `<a href="${escapeHtml(item.href)}">${escapeHtml(item.label)}</a>`).join("");
-  const evidence = page.hero.evidence.map((item) => `<li><strong>${escapeHtml(item.label)}</strong><span>${escapeHtml(item.value)}</span></li>`).join("");
   const featuredHtml = featured.map((credential) => renderFeatured(credential, language, page)).join("\n");
   const groupHtml = groups.map((group) => renderGroup(group, language, page)).join("\n");
   return `<!-- BEGIN GENERATED CERTIFICATION CONTENT -->
   <!-- certification-source: assets/data/certifications.json sha256=${sourceHash} -->
   <main id="main-content" class="wrap">
     <section class="card reveal certifications-hero" aria-labelledby="cert-page-title">
-      <div class="section-head"><div><p class="small">${escapeHtml(page.hero.eyebrow)}</p><h1 class="title" id="cert-page-title">${escapeHtml(page.hero.title)}</h1><p class="summary">${escapeHtml(page.hero.summary)}</p></div><aside class="certifications-hero-panel" aria-label="${escapeHtml(page.hero.panelAria)}"><span class="project-label">${escapeHtml(page.hero.panelLabel)}</span><strong>${escapeHtml(page.hero.panelTitle)}</strong><p>${escapeHtml(page.hero.panelBody)}</p></aside></div>
-      ${renderPageActions(page.hero.actions)}
-      <ul class="credential-evidence-summary" aria-label="${escapeHtml(page.hero.evidenceAria)}">${evidence}</ul>
+      <h1 class="title" id="cert-page-title">${escapeHtml(page.hero.title)}</h1>
+      <p class="summary">${escapeHtml(page.hero.summary)}</p>
       <nav class="cert-category-summary" aria-label="${escapeHtml(page.hero.navigationAria)}">${navigation}</nav>
     </section>
 ${featuredHtml}

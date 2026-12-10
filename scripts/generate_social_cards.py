@@ -9,10 +9,10 @@ OUTPUT = ROOT / "assets" / "images" / "social"
 WIDTH, HEIGHT = 1200, 630
 
 CARDS = {
-    "home.png": ("PACIFIQUE FASHAHO", "Computer Science Professional", "Software Engineering • IT Systems • Data Analytics", "EN", "Technical Problem-Solving"),
-    "home-fr.png": ("PACIFIQUE FASHAHO", "Professionnel de l’informatique", "Génie logiciel • Systèmes informatiques • Analyse de données", "FR", "Résolution de problèmes techniques"),
-    "projects.png": ("PROJECT PORTFOLIO", "Practical IT Support Projects", "Windows • Workstations • Networks • Printers", "EN"),
-    "projects-fr.png": ("PORTFOLIO DE PROJETS", "Projets pratiques de support informatique", "Windows • Postes • Réseaux • Imprimantes", "FR"),
+    "home.png": ("WORK AND PROJECTS", "IT Professional", "ICT support • Data analysis • Prompt engineering • Web development", "EN"),
+    "home-fr.png": ("PARCOURS ET PROJETS", "Professionnel de l’informatique", "Support TIC • Analyse de données • Ingénierie de prompts • Développement web", "FR"),
+    "projects.png": ("PORTFOLIO", "Projects and case studies", "Data analysis • Automation • Web development • IT support", "EN"),
+    "projects-fr.png": ("PORTFOLIO", "Projets et études de cas", "Analyse de données • Automatisation • Web • Support informatique", "FR"),
     "it-support-workflow.png": ("IT SUPPORT CASE STUDY", "Workstation Setup & Troubleshooting", "8-stage method • 6 validation checks", "EN"),
     "it-support-workflow-fr.png": ("ÉTUDE DE CAS — SUPPORT IT", "Configuration et dépannage d’un poste", "Méthode en 8 étapes • 6 vérifications", "FR"),
     "network-printer.png": ("IT SUPPORT CASE STUDY", "Network & Shared Printer Troubleshooting", "Layered diagnosis • Validation • Escalation", "EN"),
@@ -21,12 +21,12 @@ CARDS = {
     "workstation-setup-fr.png": ("LISTE DE CONTRÔLE — SUPPORT IT", "Nouveau poste et configuration utilisateur", "Préparation • Validation • Remise", "FR"),
     "support-resources.png": ("PRINTABLE IT SUPPORT RESOURCES", "Practical Checklists for Safer Support", "Incident intake • Diagnosis • Handover • Escalation", "EN"),
     "support-resources-fr.png": ("RESSOURCES IMPRIMABLES — SUPPORT IT", "Listes pratiques pour un support plus sûr", "Incident • Diagnostic • Remise • Escalade", "FR"),
-    "certifications.png": ("VERIFIED LEARNING EVIDENCE", "IT Support Certifications", "Google IT Support • Office tools • Complementary learning", "EN"),
-    "certifications-fr.png": ("PREUVES DE FORMATION VÉRIFIÉES", "Certifications en support informatique", "Google IT Support • Bureautique • Formations complémentaires", "FR"),
-    "data-cleaning.png": ("DATA ANALYTICS CASE STUDY", "Data Cleaning & Reporting Workflow", "7 quality issues • 6 validation checks", "EN", "Technology Professional • Goma, DR Congo"),
-    "data-cleaning-fr.png": ("ÉTUDE DE CAS — ANALYSE DE DONNÉES", "Nettoyage et reporting des données", "7 problèmes de qualité • 6 validations", "FR", "Professionnel des technologies numériques • Goma, RD Congo"),
-    "sales-dashboard.png": ("DATA ANALYTICS CASE STUDY", "Sales Performance Dashboard", "Excel KPIs • Trends • Reporting", "EN", "Technology Professional • Goma, DR Congo"),
-    "sales-dashboard-fr.png": ("ÉTUDE DE CAS — ANALYSE DE DONNÉES", "Tableau de bord des performances", "KPI Excel • Tendances • Reporting", "FR", "Professionnel des technologies numériques • Goma, RD Congo"),
+    "certifications.png": ("MICROSOFT • GOOGLE • IBM", "Professional certifications", "Data analytics • Generative AI • IT support", "EN"),
+    "certifications-fr.png": ("MICROSOFT • GOOGLE • IBM", "Certifications professionnelles", "Analyse de données • IA générative • Support informatique", "FR"),
+    "data-cleaning.png": ("DATA ANALYTICS CASE STUDY", "Data Cleaning & Reporting Workflow", "7 quality issues • 6 validation checks", "EN"),
+    "data-cleaning-fr.png": ("ÉTUDE DE CAS — ANALYSE DE DONNÉES", "Nettoyage et reporting des données", "7 problèmes de qualité • 6 validations", "FR"),
+    "sales-dashboard.png": ("DATA ANALYTICS CASE STUDY", "Sales Performance Dashboard", "Excel KPIs • Trends • Reporting", "EN"),
+    "sales-dashboard-fr.png": ("ÉTUDE DE CAS — ANALYSE DE DONNÉES", "Tableau de bord des performances", "KPI Excel • Tendances • Reporting", "FR"),
 }
 
 
@@ -56,7 +56,6 @@ def generate(
     title: str,
     detail: str,
     language: str,
-    role: str = "IT Support Technician • Goma, DR Congo",
 ) -> None:
     image = Image.new("RGB", (WIDTH, HEIGHT), "#071527")
     draw = ImageDraw.Draw(image)
@@ -71,7 +70,10 @@ def generate(
     title_font = fit_text(draw, title, 900)
     detail_font = fit_text(draw, detail, 900, initial=29, minimum=20)
     brand_font = font("segoeuib.ttf", 26)
-    role_font = fit_text(draw, role, 850, initial=22, minimum=18)
+    site = "pacifiquefashaho.me/fr/" if language == "FR" else "pacifiquefashaho.me"
+    profession = "Professionnel de l’informatique" if language == "FR" else "IT Professional"
+    byline = site if title == profession else f"{profession} • {site}"
+    byline_font = font("segoeuib.ttf", 22)
     badge_font = font("segoeuib.ttf", 18)
 
     draw.text((130, 112), eyebrow, font=eyebrow_font, fill="#73b7ff")
@@ -80,7 +82,7 @@ def generate(
     draw.line((132, 395, 1060, 395), fill="#24476b", width=2)
     draw.ellipse((132, 447, 148, 463), fill="#60a5fa")
     draw.text((168, 430), "Pacifique Fashaho", font=brand_font, fill="#f6f9fc")
-    draw.text((168, 474), role, font=role_font, fill="#9db2c9")
+    draw.text((168, 474), byline, font=byline_font, fill="#9db2c9")
     draw.rounded_rectangle((1042, 504, 1102, 544), radius=20, fill="#173b61")
     bbox = draw.textbbox((0, 0), language, font=badge_font)
     draw.text((1072 - (bbox[2] - bbox[0]) / 2, 513), language, font=badge_font, fill="#dbeafe")

@@ -1,0 +1,41 @@
+main.wrap {
+  --section-space: clamp(1rem, 2vw, 1.5rem);
+}
+
+main.wrap > * + :is(section, nav) {
+  margin-block-start: var(--section-space);
+}
+
+main.wrap > .card {
+  padding: clamp(1.125rem, 2.5vw, 2rem);
+}
+
+main.wrap .section-head {
+  margin-block-end: 1rem;
+}
+
+main.wrap .card .section-head > div > .small:first-child,
+main.wrap :is(.project-label, .section-eyebrow, .small, .stat .label, .tag, .cc-ico,
+    .case-study-metadata span, .case-study-nav a, .case-study-flow li > span,
+    .software-classification span, .software-snapshot span, .software-decision > span,
+    .software-flow strong, .software-flow span, .software-terminal header, .software-terminal code) {
+  font-size: max(14px, 0.875rem);
+  line-height: 1.5;
+}
+
+main.wrap :is(.project-label, .section-eyebrow, .software-decision > span) {
+  letter-spacing: 0.035em;
+}
+
+main.wrap :is(.project-label, .software-decision > span) + :is(p, h3) {
+  margin-block-start: 0.5rem;
+}
+
+main.wrap .software-flow li::before {
+  font-size: max(14px, 0.875rem);
+  color: var(--on-accent);
+}
+
+main.wrap .case-study-flow li > span {
+  color: var(--on-accent);
+}
