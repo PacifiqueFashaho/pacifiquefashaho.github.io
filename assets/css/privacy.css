@@ -1,0 +1,40 @@
+.privacy-content {
+  display: grid;
+  gap: 16px;
+  max-width: 54rem;
+}
+
+.privacy-content > section {
+  padding: clamp(18px, 4vw, 36px);
+}
+
+.privacy-content :is(h1, h2, p, ul) {
+  margin: 0;
+}
+
+.privacy-content :is(p, ul) {
+  max-width: 68ch;
+  line-height: 1.65;
+}
+
+.privacy-content section > * + * {
+  margin-block-start: 1rem;
+}
+
+.privacy-content ul {
+  padding-inline-start: 1.4em;
+}
+
+.privacy-content li + li {
+  margin-block-start: 0.5em;
+}
+
+.privacy-content a {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 480px) {
+  .privacy-content .btns {
+    flex-direction: column;
+  }
+}

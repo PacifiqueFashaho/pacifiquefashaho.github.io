@@ -21,6 +21,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/css/style.css" />
   <link rel="stylesheet" href="assets/css/pages.css" />
+  <link rel="stylesheet" href="assets/css/case-studies.css" />
   <meta property="og:title" content="Network &amp; Shared Printer Troubleshooting | Pacifique Fashaho" />
   <meta property="og:description" content="A transparent, representative workflow for diagnosing connectivity and shared printer problems, validating restored service, and deciding when to escalate." />
   <meta property="og:image" content="https://pacifiquefashaho.me/assets/images/social/network-printer.png" />
@@ -105,47 +106,41 @@
     <section class="card reveal" aria-labelledby="case-study-title">
       <div class="section-head">
         <div>
-          <p class="small">Representative IT Support Workflow</p>
-          <h1 class="title" id="case-study-title">Network Connectivity &amp; Shared Printer Troubleshooting</h1>
-          <p class="summary">
-            A reusable support workflow showing how I would separate a connection problem from a printer,
-            Windows service, driver, or access problem. It represents practical support methods and does not
-            describe a specific client incident.
-          </p>
+          <p class="small">Troubleshooting example</p>
+          <h1 class="title" id="case-study-title">When a shared printer stops printing</h1>
+          <p class="summary">At SMITH, I help customers print and scan documents. Here’s how I’d approach a familiar problem. Someone sends a document from a Windows computer and nothing comes out. I’d start by asking, “Can anyone else print to this printer?”</p>
         </div>
         <div class="btns">
-          <a class="btn primary" href="it-support-resources.html#network-printer-checklist">Use the Checklist</a>
+          <a class="btn primary" href="#diagnostic-workflow">View Diagnostic Steps</a>
+          <a class="btn" href="it-support-resources.html#network-printer-checklist">Use the Checklist</a>
           <a class="btn" href="projects.html">← Back to Projects</a>
         </div>
       </div>
-      <div class="stats" aria-label="Workflow summary">
-        <div class="stat"><span class="stat-num">8</span><span class="label">Diagnostic Stages</span></div>
-        <div class="stat"><span class="stat-num">3</span><span class="label">Service Layers</span></div>
-        <div class="stat"><span class="stat-num">5</span><span class="label">Escalation Triggers</span></div>
-      </div>
     </section>
 
-    <section class="card reveal" style="margin-top:16px;" aria-labelledby="scope-title">
-      <div class="section-head"><div><h2 id="scope-title">Scenario and Evidence Boundary</h2><span class="small">A transparent portfolio demonstration</span></div></div>
+    <section class="card reveal" aria-labelledby="scope-title">
+      <div class="section-head"><div><h2 id="scope-title">How I’d Narrow Down the Problem</h2></div></div>
       <div class="project-brief">
-        <div><span class="project-label">Representative symptoms</span><p>A Windows user cannot reach expected services, cannot discover a shared printer, or sends jobs that remain in the queue. End users can first follow the <a href="windows-wifi-no-internet-safe-checks.html">safe Wi-Fi observations before technician diagnostics</a>.</p></div>
-        <div><span class="project-label">Operational impact</span><p>Connectivity and printing interruptions can block communication, document handling, and routine office work.</p></div>
-        <div><span class="project-label">Objective</span><p>Locate the affected layer, apply the least disruptive safe action, validate the original user task, and document the result.</p></div>
-        <div><span class="project-label">Evidence boundary</span><p>No client, ticket, organization, private address, network diagram, resolution time, or guaranteed result is represented.</p></div>
+        <div>
+          <span class="project-label">One workstation is affected</span>
+          <p>If others can print to the same device, I’d start with the affected workstation’s connection, printer selection, and print queue.</p>
+        </div>
+        <div>
+          <span class="project-label">Several users are affected</span>
+          <p>If several users can’t print to the same device, I’d check what they share, starting with the printer itself and its network connection.</p>
+        </div>
+        <div>
+          <span class="project-label">Verify with the user</span>
+          <p>I’d print a test page, then ask the person to try their own document again. That last check tells me whether they can get back to work.</p>
+        </div>
+        <div>
+          <span class="project-label">Document the result</span>
+          <p>I’d record who was affected without identifying individuals, what the checks showed, what changed, and whether the original task worked.</p>
+        </div>
       </div>
     </section>
 
-    <section class="card reveal" style="margin-top:16px;" aria-labelledby="tools-title">
-      <div class="section-head"><div><h2 id="tools-title">Tools and Observation Points</h2><span class="small">Built-in checks before disruptive changes</span></div></div>
-      <div class="skills-grid">
-        <article class="skill-card"><div class="skill-top"><div class="skill-ico" aria-hidden="true">1</div><div><strong>Physical and adapter checks</strong><div class="small">Power, cables, Wi-Fi, Ethernet, link state</div></div></div><p class="small">Confirm that the device and connection path are available before changing software.</p></article>
-        <article class="skill-card"><div class="skill-top"><div class="skill-ico" aria-hidden="true">2</div><div><strong>Windows network tools</strong><div class="small">Settings, ipconfig, ping, nslookup</div></div></div><p class="small">Separate local configuration, gateway reachability, external access, and DNS resolution.</p></article>
-        <article class="skill-card"><div class="skill-top"><div class="skill-ico" aria-hidden="true">3</div><div><strong>Printer controls</strong><div class="small">Queue, default device, spooler, driver</div></div></div><p class="small">Check whether Windows, the shared path, or the printer is preventing output.</p></article>
-        <article class="skill-card"><div class="skill-top"><div class="skill-ico" aria-hidden="true">4</div><div><strong>Support record</strong><div class="small">Symptoms, tests, actions, results</div></div></div><p class="small">Preserve a concise, anonymized record that another technician can understand.</p></article>
-      </div>
-    </section>
-
-    <section class="card reveal" style="margin-top:16px;" aria-labelledby="workflow-title">
+    <section id="diagnostic-workflow" class="card reveal" aria-labelledby="workflow-title">
       <div class="section-head"><div><h2 id="workflow-title">Eight-Stage Diagnostic Workflow</h2><span class="small">Move from the simplest checks to service-specific tests</span></div></div>
       <div class="timeline">
         <article class="timeline-item"><details class="timeline-card" open><summary><span class="timeline-marker" aria-hidden="true"></span><span class="logo-box"><span aria-hidden="true">1</span></span><span class="timeline-head"><strong>Confirm scope and impact</strong><span class="small">One device, several users, network, printer, or application?</span></span></summary><ul><li>Record the exact task that fails and any recent change.</li><li>Check whether other services or users are affected.</li><li>Avoid collecting private user or organizational data.</li></ul></details></article>
@@ -159,7 +154,18 @@
       </div>
     </section>
 
-    <section class="card reveal" style="margin-top:16px;" aria-labelledby="escalation-title">
+    <section class="card reveal" aria-labelledby="tools-title">
+      <div class="section-head"><div><h2 id="tools-title">Tools and Observation Points</h2><span class="small">Built-in checks before disruptive changes</span></div></div>
+      <p>If the workstation also has trouble getting online, start with these <a href="windows-wifi-no-internet-safe-checks.html">safe Wi-Fi checks</a>.</p>
+      <div class="skills-grid">
+        <article class="skill-card"><div class="skill-top"><div class="skill-ico" aria-hidden="true">1</div><div><strong>Physical and adapter checks</strong><div class="small">Power, cables, Wi-Fi, Ethernet, link state</div></div></div><p class="small">Confirm that the device and connection path are available before changing software.</p></article>
+        <article class="skill-card"><div class="skill-top"><div class="skill-ico" aria-hidden="true">2</div><div><strong>Windows network tools</strong><div class="small">Settings, ipconfig, ping, nslookup</div></div></div><p class="small">Separate local configuration, gateway reachability, external access, and DNS resolution.</p></article>
+        <article class="skill-card"><div class="skill-top"><div class="skill-ico" aria-hidden="true">3</div><div><strong>Printer controls</strong><div class="small">Queue, default device, spooler, driver</div></div></div><p class="small">Check whether Windows, the shared path, or the printer is preventing output.</p></article>
+        <article class="skill-card"><div class="skill-top"><div class="skill-ico" aria-hidden="true">4</div><div><strong>Support record</strong><div class="small">Symptoms, tests, actions, results</div></div></div><p class="small">Preserve a concise, anonymized record that another technician can understand.</p></article>
+      </div>
+    </section>
+
+    <section class="card reveal" aria-labelledby="escalation-title">
       <div class="section-head"><div><h2 id="escalation-title">Escalation Decision</h2><span class="small">Stop when authority, safety, or infrastructure scope changes</span></div></div>
       <div class="skills-grid">
         <article class="skill-card"><div class="skill-top"><div class="skill-ico" aria-hidden="true">A</div><div><strong>Access or policy</strong><div class="small">Administrative rights or shared-resource permission is required</div></div></div></article>
@@ -170,9 +176,9 @@
       </div>
     </section>
 
-    <section class="card reveal" style="margin-top:16px;" aria-labelledby="evidence-title">
+    <section class="card reveal" aria-labelledby="evidence-title">
       <div class="section-head">
-        <div><h2 id="evidence-title">Continue the IT Support Evidence</h2><p class="summary">Review workstation preparation, the broader troubleshooting workflow, or reusable support checklists.</p></div>
+        <div><h2 id="evidence-title">More of my support work</h2></div>
         <div class="btns">
           <a class="btn primary" href="project-workstation-user-setup.html">Workstation &amp; User Setup</a>
           <a class="btn" href="project-it-support-case-study.html">Core Troubleshooting Workflow</a>
@@ -182,7 +188,7 @@
     </section>
   </main>
   <footer class="site-footer"><div class="wrap">
-    <div class="site-footer__lead"><div><a class="site-footer__brand" href="index.html" aria-label="Pacifique Fashaho homepage"><span class="dot" aria-hidden="true"></span><span><strong>Pacifique Fashaho</strong><small>Computer Science Professional</small></span></a><p class="site-footer__summary">Specializing in software engineering, IT systems, data analytics, and technical problem-solving through practical, evidence-led work.</p></div><div class="site-footer__actions" aria-label="Recruiter actions"><a class="btn primary" href="portfolio.html#contact">Contact Pacifique</a><a class="btn" href="Pacifique_Fashaho_CV.pdf" target="_blank" rel="noreferrer noopener">View Resume</a></div></div>
+    <div class="site-footer__lead"><div><a class="site-footer__brand" href="index.html" aria-label="Pacifique Fashaho homepage"><span class="dot" aria-hidden="true"></span><span><strong>Pacifique Fashaho</strong><small>IT Professional</small></span></a><p class="site-footer__summary">Specializing in software engineering, IT systems, data analytics, and technical problem-solving through practical, evidence-led work.</p></div><div class="site-footer__actions" aria-label="Recruiter actions"><a class="btn primary" href="portfolio.html#contact">Contact Pacifique</a><a class="btn" href="Pacifique_Fashaho_CV.pdf" target="_blank" rel="noreferrer noopener">View Resume</a></div></div>
     <div class="site-footer__links"><nav aria-labelledby="footer-portfolio-title"><h2 id="footer-portfolio-title">Portfolio</h2><ul><li><a href="index.html">About</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="projects.html">Projects</a></li><li><a href="it-support-knowledge.html">Knowledge Guides</a></li><li><a href="certifications.html">Certifications</a></li><li><a href="portfolio.html#experience">Experience</a></li></ul></nav><nav aria-labelledby="footer-professional-title"><h2 id="footer-professional-title">Professional</h2><ul><li><a href="mailto:pacifiquefashaho04@gmail.com">Email</a></li><li><a href="https://www.linkedin.com/in/pacifique-fashaho-8ab656388" target="_blank" rel="noreferrer noopener">LinkedIn <span aria-hidden="true">&nearr;</span></a></li><li><a href="https://github.com/PacifiqueFashaho" target="_blank" rel="noreferrer noopener">GitHub <span aria-hidden="true">&nearr;</span></a></li></ul></nav></div>
     <div class="site-footer__bottom"><span>&copy; <span data-current-year>2026</span> Pacifique Fashaho</span><a class="site-footer__back" href="#main-content">Back to page start <span aria-hidden="true">&uarr;</span></a></div>
   </div></footer>

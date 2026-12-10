@@ -348,7 +348,7 @@
   place-items: center;
   border: none;
   border-radius: 20px;
-  color: #ffffff;
+  color: var(--on-accent);
   background: linear-gradient(135deg, var(--accent), var(--accent2));
   box-shadow: 0 18px 34px rgba(37, 99, 235, 0.28);
   cursor: pointer;
@@ -620,7 +620,7 @@ body.assistant-modal-open::before {
   min-height: 44px;
   border: none;
   border-radius: 14px;
-  color: #ffffff;
+  color: var(--on-accent);
   background: linear-gradient(135deg, var(--accent), var(--accent2));
   font-weight: 900;
   cursor: pointer;
@@ -697,7 +697,7 @@ body.assistant-modal-open::before {
 
 .chat-action-btn.primary {
   border: none;
-  color: #ffffff;
+  color: var(--on-accent);
   background: linear-gradient(135deg, var(--accent), var(--accent2));
 }
 

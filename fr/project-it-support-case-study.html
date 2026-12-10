@@ -15,7 +15,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../assets/css/style.css" /><link rel="stylesheet" href="../assets/css/pages.css" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <link rel="stylesheet" href="../assets/css/case-studies.css" /><link rel="stylesheet" href="../assets/css/pages.css" />
   <meta property="og:title" content="Méthode de dépannage d’un poste Windows | Pacifique Fashaho" />
   <meta property="og:description" content="Une méthode en huit étapes pour cadrer, diagnostiquer, corriger, valider et documenter un incident sur un poste Windows." />
   <meta property="og:image" content="https://pacifiquefashaho.me/assets/images/social/it-support-workflow-fr.png" /><meta property="og:image:type" content="image/png" /><meta property="og:image:width" content="1200" /><meta property="og:image:height" content="630" /><meta property="og:image:alt" content="Aperçu de l’étude de cas sur la configuration et le dépannage d’un poste" />
@@ -80,7 +81,7 @@
     <nav class="card reveal case-study-nav" aria-label="Sommaire de l’étude de cas">
       <a href="#overview-title">Contexte</a><a href="#risks-title">Diagnostic</a><a href="#workflow-title">Méthode</a><a href="#validation-title">Validation</a><a href="#outcomes-title">Portée</a><a href="#skills-title">Compétences</a>
     </nav>
-    <section class="card reveal" style="margin-top:16px;" aria-labelledby="preview-title">
+    <section class="card reveal" aria-labelledby="preview-title">
       <div class="section-head"><div><h2 id="preview-title">Le parcours de résolution</h2><span class="small">Quatre phases, de l’incident à une remise vérifiée</span></div></div>
       <ol class="case-study-flow">
         <li><span>01</span><div><strong>Cadrer</strong><p>Impact, priorité, symptômes et périmètre.</p></div></li>
@@ -90,13 +91,13 @@
       </ol>
       <p class="case-study-boundary"><strong>Limite de preuve :</strong> cette page documente une méthode représentative. Elle ne revendique ni incident client précis, ni SLA, ni amélioration chiffrée garantie.</p>
     </section>
-    <section class="card reveal" style="margin-top:16px;" aria-labelledby="overview-title"><div class="section-head"><div><h2 id="overview-title">Aperçu du cas</h2><span class="small">Contexte, problème, objectif et périmètre</span></div></div><div class="project-brief">
+    <section class="card reveal" aria-labelledby="overview-title"><div class="section-head"><div><h2 id="overview-title">Aperçu du cas</h2><span class="small">Contexte, problème, objectif et périmètre</span></div></div><div class="project-brief">
       <div><span class="project-label">Contexte</span><p>Un poste Windows partagé dans un petit environnement de services prend en charge les applications bureautiques, l’impression, Internet et le travail quotidien.</p></div>
       <div><span class="project-label">Problème</span><p>Les symptômes possibles incluent un démarrage lent, des erreurs logicielles, une imprimante indisponible ou une connexion réseau instable.</p></div>
       <div><span class="project-label">Objectif</span><p>Rétablir le service de façon sûre, vérifier la tâche d’origine de l’utilisateur et documenter le résultat.</p></div>
       <div><span class="project-label">Limite de preuve</span><p>Le scénario représente une méthode de travail et ne prétend pas décrire un incident client particulier.</p></div>
     </div></section>
-    <section class="card reveal" style="margin-top:16px;" aria-labelledby="risks-title">
+    <section class="card reveal" aria-labelledby="risks-title">
       <div class="section-head"><div><h2 id="risks-title">Symptômes et risques opérationnels</h2><span class="small">Ce qu’il faut distinguer avant d’intervenir</span></div></div>
       <div class="skills-grid">
         <article class="skill-card"><div class="skill-top"><div class="skill-ico" aria-hidden="true">01</div><div><strong>Poste lent</strong><div class="small">Démarrage et applications</div></div></div><p class="small">Charge au démarrage, stockage, mémoire, mises à jour et processus d’arrière-plan demandent une vérification structurée.</p></article>
@@ -105,7 +106,7 @@
         <article class="skill-card"><div class="skill-top"><div class="skill-ico" aria-hidden="true">04</div><div><strong>Risque utilisateur</strong><div class="small">Données et continuité du service</div></div></div><p class="small">Une action non contrôlée peut aggraver l’incident, masquer sa cause ou compromettre des fichiers importants.</p></article>
       </div>
     </section>
-    <section class="card reveal" style="margin-top:16px;" aria-labelledby="tools-title">
+    <section class="card reveal" aria-labelledby="tools-title">
       <div class="section-head"><div><h2 id="tools-title">Outils et ressources techniques</h2><span class="small">Des outils simples, choisis selon l’hypothèse à vérifier</span></div></div>
       <div class="skills-grid">
         <article class="skill-card"><div class="skill-top"><div class="skill-ico" aria-hidden="true">W</div><div><strong>Administration Windows</strong><div class="small">Tâches, périphériques, paramètres et services</div></div></div><p class="small">Pour examiner les ressources, le démarrage, les pilotes, les comptes et les services nécessaires.</p></article>
@@ -114,7 +115,7 @@
         <article class="skill-card"><div class="skill-top"><div class="skill-ico" aria-hidden="true">DOC</div><div><strong>Documentation de support</strong><div class="small">Symptômes, actions, tests et suite</div></div></div><p class="small">Pour rendre l’intervention compréhensible, reproductible et prête à être escaladée si nécessaire.</p></article>
       </div>
     </section>
-    <section class="card reveal" style="margin-top:16px;" aria-labelledby="workflow-title">
+    <section class="card reveal" aria-labelledby="workflow-title">
       <div class="section-head"><div><h2 id="workflow-title">Méthode représentative en huit étapes</h2><span class="small">Ouvrez chaque étape pour voir les contrôles associés</span></div></div>
       <div class="timeline">
         <article class="timeline-item"><details class="timeline-card" open><summary><span class="timeline-marker" aria-hidden="true"></span><span class="logo-box"><span aria-hidden="true">1</span></span><span class="timeline-head"><strong>Recueillir les symptômes et définir la priorité</strong><span class="small">Comprendre ce qui échoue, depuis quand et pour qui</span></span></summary><ul><li>Noter le problème, le message affiché et les changements récents.</li><li>Identifier la tâche utilisateur bloquée et l’impact opérationnel.</li><li>Reproduire le symptôme avant toute modification.</li></ul></details></article>
@@ -127,7 +128,7 @@
         <article class="timeline-item"><details class="timeline-card"><summary><span class="timeline-marker" aria-hidden="true"></span><span class="logo-box"><span aria-hidden="true">8</span></span><span class="timeline-head"><strong>Valider, documenter et expliquer</strong><span class="small">Confirmer le service utile et préparer la suite</span></span></summary><ul><li>Répéter la tâche qui échouait avec l’utilisateur.</li><li>Noter symptômes, contrôles, actions et résultats.</li><li>Expliquer les recommandations ou escalader avec les preuves recueillies.</li></ul></details></article>
       </div>
     </section>
-    <section class="card reveal" style="margin-top:16px;" aria-labelledby="solution-title">
+    <section class="card reveal" aria-labelledby="solution-title">
       <div class="section-head"><div><h2 id="solution-title">Actions correctives représentatives</h2><span class="small">Une correction ciblée dépend toujours du diagnostic confirmé</span></div></div>
       <div class="project-brief">
         <div><span class="project-label">Performance</span><p>Réduire une charge de démarrage inutile, libérer de l’espace ou appliquer une mise à jour approuvée.</p></div>
@@ -137,7 +138,7 @@
       </div>
       <p class="small"><a href="windows-storage-full-safe-checks.html">Commencer par les vérifications sûres destinées à l’utilisateur lorsque Windows signale un lecteur plein.</a></p>
     </section>
-    <section class="card reveal" style="margin-top:16px;" aria-labelledby="validation-title">
+    <section class="card reveal" aria-labelledby="validation-title">
       <div class="section-head"><div><h2 id="validation-title">Six contrôles de validation</h2><span class="small">Le service n’est rétabli que lorsque la tâche utile fonctionne</span></div></div>
       <div class="skills-grid validation-grid">
         <article class="skill-card"><div class="skill-top"><div class="skill-ico" aria-hidden="true">1</div><div><strong>Démarrage</strong><div class="small">Bureau Windows utilisable</div></div></div></article>
@@ -148,7 +149,7 @@
         <article class="skill-card"><div class="skill-top"><div class="skill-ico" aria-hidden="true">6</div><div><strong>Parcours utilisateur</strong><div class="small">Tâche initiale répétée avec succès</div></div></div></article>
       </div>
     </section>
-    <section class="card reveal" style="margin-top:16px;" aria-labelledby="outcomes-title">
+    <section class="card reveal" aria-labelledby="outcomes-title">
       <div class="section-head"><div><h2 id="outcomes-title">Portée documentée</h2><span class="small">Ce que cette publication démontre objectivement</span></div></div>
       <div class="project-brief">
         <div><span class="project-label">4 domaines</span><p>Windows, matériel et périphériques, impression et connectivité réseau.</p></div>
@@ -158,7 +159,7 @@
       </div>
       <p class="case-study-boundary"><strong>Note de portée :</strong> ces nombres décrivent la méthode publiée. Ils ne représentent ni résultats client, ni volume de tickets, ni garantie de performance.</p>
     </section>
-    <section class="card reveal" style="margin-top:16px;" aria-labelledby="learning-title">
+    <section class="card reveal" aria-labelledby="learning-title">
       <div class="section-head"><div><h2 id="learning-title">Principes de support démontrés</h2><span class="small">Les décisions qui rendent une intervention plus fiable</span></div></div>
       <div class="skills-grid">
         <article class="skill-card"><div class="skill-top"><div class="skill-ico" aria-hidden="true">A</div><div><strong>Partir de la tâche réelle</strong><div class="small">Le succès technique doit restaurer le travail utile</div></div></div><p class="small">Un poste n’est pas réellement rétabli tant que l’utilisateur ne peut pas refaire l’action qui échouait.</p></article>
@@ -167,11 +168,11 @@
         <article class="skill-card"><div class="skill-top"><div class="skill-ico" aria-hidden="true">D</div><div><strong>Documenter la suite</strong><div class="small">La continuité dépend de preuves claires</div></div></div><p class="small">Des notes concises permettent un suivi plus rapide et une escalade mieux préparée.</p></article>
       </div>
     </section>
-    <section class="card reveal" style="margin-top:16px;" aria-labelledby="skills-title">
+    <section class="card reveal" aria-labelledby="skills-title">
       <div class="section-head"><div><h2 id="skills-title">Compétences démontrées</h2><span class="small">Capacités techniques et professionnelles visibles dans la méthode</span></div></div>
       <div class="project-tags" aria-label="Compétences démontrées"><span class="tag">Support utilisateurs</span><span class="tag">Dépannage Windows</span><span class="tag">Diagnostic matériel</span><span class="tag">Support imprimantes</span><span class="tag">Diagnostic LAN</span><span class="tag">Contrôles DNS</span><span class="tag">Validation fonctionnelle</span><span class="tag">Documentation technique</span><span class="tag">Communication</span><span class="tag">Escalade structurée</span></div>
     </section>
-    <section class="card reveal case-study-cta" style="margin-top:16px;" aria-labelledby="cta-title"><div class="section-head"><div><h2 id="cta-title">Besoin d’un support informatique structuré ?</h2><p class="summary">Je peux contribuer à la configuration de postes Windows, au dépannage de proximité, au support imprimantes, aux contrôles réseau de base et à la documentation technique.</p></div><div class="btns"><a class="btn primary" href="portfolio.html#contact">Me contacter</a><a class="btn" href="project-network-printer-case-study.html">Voir le cas réseau et imprimante</a><a class="btn" href="project-workstation-user-setup.html">Voir la configuration de poste</a><a class="btn" href="it-support-resources.html">Ouvrir les ressources IT</a></div></div></section>
+    <section class="card reveal case-study-cta" aria-labelledby="cta-title"><div class="section-head"><div><h2 id="cta-title">Besoin d’un support informatique structuré ?</h2><p class="summary">Je peux contribuer à la configuration de postes Windows, au dépannage de proximité, au support imprimantes, aux contrôles réseau de base et à la documentation technique.</p></div><div class="btns"><a class="btn primary" href="portfolio.html#contact">Me contacter</a><a class="btn" href="project-network-printer-case-study.html">Voir le cas réseau et imprimante</a><a class="btn" href="project-workstation-user-setup.html">Voir la configuration de poste</a><a class="btn" href="it-support-resources.html">Ouvrir les ressources IT</a></div></div></section>
   </main>
   <footer class="site-footer"><div class="wrap">
     <div class="site-footer__lead"><div><a class="site-footer__brand" href="index.html" aria-label="Page d’accueil de Pacifique Fashaho"><span class="dot" aria-hidden="true"></span><span><strong>Pacifique Fashaho</strong><small>Professionnel de l’informatique</small></span></a><p class="site-footer__summary">Spécialisé en génie logiciel, systèmes informatiques, analyse de données et résolution de problèmes techniques par un travail pratique fondé sur des preuves.</p></div><div class="site-footer__actions" aria-label="Actions pour les recruteurs"><a class="btn primary" href="portfolio.html#contact">Contacter Pacifique</a><a class="btn" href="../Pacifique_Fashaho_CV_FR.pdf" target="_blank" rel="noreferrer noopener">Voir le CV</a></div></div>

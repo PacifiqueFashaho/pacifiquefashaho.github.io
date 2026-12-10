@@ -17,10 +17,9 @@ document.addEventListener("DOMContentLoaded", () => {
           "The contact form is not configured yet. Please use email.",
         received: "Thank you. Your message has been received.",
         sendingStatus: "Sending your message...",
-        serviceError: "The form service returned an error.",
         success: "Thank you. Your message has been sent successfully.",
         failure:
-          "Your message could not be sent. Please contact Pacifique through email.",
+          "I couldn’t confirm delivery. Your message is still here. Try again or email pacifiquefashaho04@gmail.com.",
         errorsFound: (count) =>
           "Please correct " + count + " " +
           (count === 1 ? "field" : "fields") + " before sending.",
@@ -32,13 +31,13 @@ document.addEventListener("DOMContentLoaded", () => {
       },
       copyEmail: {
         success: "Email copied to clipboard.",
-        failure: "Copy failed. Use the email link instead."
+        failure: "Select the address above and copy it manually."
       },
       assistant: {
         copyFailure:
           "The message could not be copied. Continue by email or use the contact form.",
         formPrefilled:
-          "The assistant added the prepared subject and message. Complete your name and email, review everything, then send.",
+          "Draft added. Check the subject and message before sending.",
         emailGreeting: "Hello Pacifique,",
         emailClosing: "Best regards,"
       }
@@ -51,11 +50,10 @@ document.addEventListener("DOMContentLoaded", () => {
           "Le formulaire de contact n\u2019est pas encore configur\u00E9. Utilisez l\u2019email.",
         received: "Merci. Votre message a bien \u00E9t\u00E9 re\u00E7u.",
         sendingStatus: "Envoi de votre message...",
-        serviceError: "Le service du formulaire a retourn\u00E9 une erreur.",
         success:
           "Merci. Votre message a \u00E9t\u00E9 envoy\u00E9 avec succ\u00E8s.",
         failure:
-          "Votre message n\u2019a pas pu \u00EAtre envoy\u00E9. Contactez Pacifique par email.",
+          "Envoi non confirmé. Votre message reste dans le formulaire. Réessayez ou envoyez un email à pacifiquefashaho04@gmail.com.",
         errorsFound: (count) =>
           "Corrigez " + count + " " +
           (count === 1 ? "champ" : "champs") + " avant l\u2019envoi.",
@@ -68,13 +66,13 @@ document.addEventListener("DOMContentLoaded", () => {
       copyEmail: {
         success: "Adresse email copi\u00E9e.",
         failure:
-          "La copie a \u00E9chou\u00E9. Utilisez directement le lien email."
+          "Sélectionnez l’adresse ci-dessus et copiez-la manuellement."
       },
       assistant: {
         copyFailure:
           "Le message n\u2019a pas pu \u00EAtre copi\u00E9. Continuez par email ou utilisez le formulaire.",
         formPrefilled:
-          "L\u2019assistant a ajout\u00E9 l\u2019objet et le message. Compl\u00E9tez votre nom et votre email, relisez le tout, puis envoyez.",
+          "Brouillon ajouté. Vérifiez l’objet et le message avant l’envoi.",
         emailGreeting: "Bonjour Pacifique,",
         emailClosing: "Cordialement,"
       }
@@ -82,7 +80,6 @@ document.addEventListener("DOMContentLoaded", () => {
   };
 
   const strings = messages[language];
-  const serviceButtons = document.querySelectorAll(".service-chip");
   const contactForm = document.getElementById("contactForm");
   const contactFormStatus = document.getElementById("contactFormStatus");
   const contactSubmitButton = document.getElementById("contactSubmitButton");
@@ -182,23 +179,8 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  serviceButtons.forEach((button) => {
-    button.addEventListener("click", () => {
-      serviceButtons.forEach((item) => {
-        const active = item === button;
-        item.classList.toggle("active", active);
-        item.setAttribute("aria-pressed", String(active));
-      });
-
-      if (contactSubject) {
-        contactSubject.value = button.dataset.service || "";
-        setContactFieldError(contactSubject);
-        contactSubject.focus();
-      }
-    });
-  });
-
   if (contactForm) {
+    contactForm.noValidate = true;
     contactForm.addEventListener("submit", async (event) => {
       event.preventDefault();
 
@@ -244,31 +226,10 @@ document.addEventListener("DOMContentLoaded", () => {
           }
         });
 
-        if (!response.ok) {
-          let errorMessage = strings.form.serviceError;
-
-          try {
-            const errorData = await response.json();
-
-            if (Array.isArray(errorData.errors) && errorData.errors.length > 0) {
-              errorMessage = errorData.errors
-                .map((item) => item.message)
-                .filter(Boolean)
-                .join(" ");
-            }
-          } catch (error) {
-            // Non-JSON: use default.
-          }
-
-          throw new Error(errorMessage);
-        }
+        if (!response.ok) throw new Error("Delivery failed");
 
         contactForm.reset();
         clearContactValidation();
-        serviceButtons.forEach((button) => {
-          button.classList.remove("active");
-          button.setAttribute("aria-pressed", "false");
-        });
         setContactFormStatus(strings.form.success, "success");
         window.portfolioAnalytics?.track("contact_complete", "contact_form");
       } catch (error) {
@@ -291,7 +252,7 @@ document.addEventListener("DOMContentLoaded", () => {
     window.clearTimeout(copyStatusTimer);
     copyStatusTimer = window.setTimeout(() => {
       copyEmailStatus.textContent = "";
-    }, 2300);
+    }, 6000);
   }
 
   function fallbackCopy(text) {
@@ -318,6 +279,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   if (copyEmailButton) {
+    copyEmailButton.hidden = false;
     copyEmailButton.addEventListener("click", async () => {
       const email =
         copyEmailButton.dataset.email || "pacifiquefashaho04@gmail.com";
@@ -639,6 +601,10 @@ document.addEventListener("DOMContentLoaded", () => {
       (chatCategoryGroup || chatSuggestions[0])?.focus();
       return;
     }
+    const previous = chatInput.value;
+    if (previous.trim() && previous !== details.draft &&
+        previous !== categoryDetails[draftCategory]?.draft &&
+        !window.confirm(language === "fr" ? "Remplacer votre texte par un nouveau brouillon ?" : "Replace your edits with a new draft?")) return;
     chatInput.value = details.draft;
     draftCategory = selectedCategory;
     updateAssistantCharacterCount();
@@ -695,7 +661,9 @@ document.addEventListener("DOMContentLoaded", () => {
     event.stopImmediatePropagation();
 
     if (chatInput.value.trim()) {
-      if (contactSubject) {
+      if (contactMessage?.value.trim() && contactMessage.value !== chatInput.value &&
+          !window.confirm(language === "fr" ? "Remplacer le message du formulaire par ce brouillon ?" : "Replace the message in the form with this draft?")) return;
+      if (contactSubject && !contactSubject.value.trim()) {
         contactSubject.value = categoryDetails[draftCategory]?.subject || (language === "fr" ? "Contact professionnel" : "Professional contact");
         setContactFieldError(contactSubject);
       }
@@ -717,7 +685,7 @@ document.addEventListener("DOMContentLoaded", () => {
       });
 
       const firstIncompleteField =
-        !contactName?.value.trim() ? contactName : contactSubject;
+        requiredContactFields.find((field) => contactFieldError(field)) || contactMessage;
       firstIncompleteField?.focus();
     }, prefersReducedMotion.matches ? 0 : 320);
   });

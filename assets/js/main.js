@@ -144,17 +144,6 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   /* =========================
-     Experience counter
-  ========================= */
-
-  const experienceCounter = document.querySelector('[data-counter="experience"]');
-  const experienceItems = document.querySelectorAll("#experience .timeline-item");
-
-  if (experienceCounter && experienceItems.length > 0) {
-    experienceCounter.dataset.target = String(experienceItems.length);
-  }
-
-  /* =========================
      Theme system
   ========================= */
 
@@ -252,7 +241,7 @@ document.addEventListener("DOMContentLoaded", () => {
      Counters
   ========================= */
 
-  const counters = document.querySelectorAll(".stat-num");
+  const counters = document.querySelectorAll(".stat-num[data-target]");
 
   function setCounter(el) {
     el.textContent = el.dataset.target || "0";
@@ -318,7 +307,13 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const filterButtons = document.querySelectorAll(".filter-btn");
   const projects = document.querySelectorAll(".project[data-category]");
-  const emptyProjects = document.getElementById("projectEmpty");
+  const projectCount = document.getElementById("project-count");
+  const projectGroups = document.querySelectorAll("[data-project-group]");
+
+  function showProjectCount(count) {
+    const label = count === 1 ? projectCount.dataset.one : projectCount.dataset.many;
+    projectCount.textContent = count + " " + label;
+  }
 
   function updateProjectVisibility(project, shouldShow) {
     project.classList.toggle("is-hidden", !shouldShow);
@@ -326,7 +321,8 @@ document.addEventListener("DOMContentLoaded", () => {
     project.style.removeProperty("transform");
   }
 
-  if (filterButtons.length > 0 && projects.length > 0) {
+  if (filterButtons.length > 0 && projectCount) {
+    showProjectCount(projects.length);
     filterButtons.forEach((button) => {
       button.addEventListener("click", () => {
         const filter = button.dataset.filter || "all";
@@ -349,9 +345,10 @@ document.addEventListener("DOMContentLoaded", () => {
           }
         });
 
-        if (emptyProjects) {
-          emptyProjects.hidden = visibleCount !== 0;
-        }
+        projectGroups.forEach((group) => {
+          group.hidden = !group.querySelector(".project[data-category]:not(.is-hidden)");
+        });
+        showProjectCount(visibleCount);
 
         scheduleScrollUi(true);
       });

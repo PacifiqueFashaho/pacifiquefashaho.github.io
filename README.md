@@ -83,7 +83,7 @@ Selected case studies:
 ├── docs/                             # Content, UX, and evidence decisions
 ├── fr/                               # French counterparts for public routes
 ├── scripts/
-│   ├── generate_recruiter_cvs.py
+│   ├── generate_accessible_cv_candidates.mjs
 │   ├── generate_social_cards.py
 │   ├── test_assistant_intents.js
 │   └── validate_site.py
@@ -164,30 +164,36 @@ The `Performance monitoring` workflow audits representative English and French p
 
 ## Optional asset generation
 
-The deployed website does not need Python or Node packages. Social-card and legacy CV maintenance use the following optional dependencies:
+### Social preview cards
 
-```bash
-python -m pip install Pillow reportlab
+Run these commands from the repository root to regenerate the social preview images at 1200 × 630 pixels.
+
+```sh
+python -m pip install Pillow
 python scripts/generate_social_cards.py
-python scripts/generate_recruiter_cvs.py
 ```
 
-Social cards are generated deterministically at `1200×630`. Review binary diffs before committing regenerated assets.
+### Update the English and French CVs
 
-### Accessible bilingual CV candidates
+1. Edit the English and French entries in `scripts/generate_accessible_cv_candidates.mjs`. The legacy script `scripts/generate_recruiter_cvs.py` writes older content directly to the public filenames.
+2. From the repository root, generate both candidates and pass the English file to the validator first and the French file second. Use Python 3, Node.js, and an installed Chrome or Edge browser.
 
-The professional CV workflow deliberately generates temporary candidate filenames; it does not replace the public PDFs. It requires Python 3 with `pypdf` and `pdfplumber`, Playwright for Node, and an installed Chrome or Edge browser:
+   ```sh
+   python -m pip install pypdf pdfplumber
+   npm install --no-save playwright
+   node scripts/generate_accessible_cv_candidates.mjs
+   python scripts/validate_accessible_cv_candidates.py output/pdf/Pacifique_Fashaho_CV_candidate.pdf output/pdf/Pacifique_Fashaho_CV_FR_candidate.pdf
+   ```
 
-```bash
-python -m pip install pypdf pdfplumber
-npm install --no-save playwright
-node scripts/generate_accessible_cv_candidates.mjs
-python scripts/validate_accessible_cv_candidates.py \
-  output/pdf/Pacifique_Fashaho_CV_candidate.pdf \
-  output/pdf/Pacifique_Fashaho_CV_FR_candidate.pdf
-```
+3. Open both candidates. Check dates, translations, and page breaks, then review reading order and links with a tagged-PDF-aware screen reader.
+4. After review, copy each candidate to its matching public filename in the repository root.
 
-Review both candidates visually and with a tagged-PDF-aware screen reader before replacing `Pacifique_Fashaho_CV.pdf` or `Pacifique_Fashaho_CV_FR.pdf`. The completed automated and visual QA record is in [`docs/phase-6-accessible-cv-candidate-generation-and-qa.md`](docs/phase-6-accessible-cv-candidate-generation-and-qa.md).
+   | Candidate in `output/pdf/` | Public filename |
+   | --- | --- |
+   | `Pacifique_Fashaho_CV_candidate.pdf` | `Pacifique_Fashaho_CV.pdf` |
+   | `Pacifique_Fashaho_CV_FR_candidate.pdf` | `Pacifique_Fashaho_CV_FR.pdf` |
+
+5. Run `python scripts/validate_site.py`. Use the CV buttons on each local homepage and portfolio page to confirm that the English pages open or download the reviewed English CV and the French pages open or download the reviewed French CV.
 
 ## Contribution safeguards
 

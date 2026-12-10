@@ -86,7 +86,7 @@
 
 .cert-btn-primary {
   border-color: transparent;
-  color: #ffffff;
+  color: var(--on-accent);
   background: linear-gradient(135deg, var(--accent), var(--accent2));
 }
 
@@ -109,6 +109,23 @@
 .credential-group .cert-actions {
   margin-top: auto;
   padding-top: 14px;
+}
+
+.credential-details {
+  margin-top: .75rem;
+  border-block-start: 1px solid var(--line);
+}
+
+.credential-details > summary {
+  min-height: 44px;
+  padding-block: .65rem;
+  color: var(--text);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.credential-details > ul {
+  margin-top: .25rem;
 }
 
 .visually-hidden {
@@ -156,19 +173,18 @@
   }
 
   .certifications-page .cert-category-summary {
-    flex-direction: row;
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    padding: 2px 0 6px;
-    scroll-snap-type: x proximity;
-    scrollbar-width: thin;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
   }
 
   .certifications-page .cert-category-summary a {
-    width: auto;
-    flex: 0 0 auto;
-    padding-inline: 14px;
-    white-space: nowrap;
-    scroll-snap-align: start;
+    padding-inline: 8px;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .certifications-page .cert-category-summary a:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
   }
 }

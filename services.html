@@ -89,44 +89,88 @@
       <div class="services-hero__layout">
         <div>
           <p class="services-eyebrow">Technology services</p>
-          <h1 id="services-title">Practical technology services with a clear scope</h1>
-          <p class="services-hero__intro">Support for systems, websites, automation, and data—organized around the problem you need to solve and the result you need to receive.</p>
-          <div class="services-hero__actions"><a class="btn primary" href="#service-contact">Discuss your need</a><a class="btn" href="projects.html">Review project evidence</a></div>
+          <h1 id="services-title">What do you need help with?</h1>
+          <p class="services-hero__intro">I can help you get a computer working again, build a bilingual website or prepare a monthly report from field data.</p>
+          <nav class="service-shortcuts" aria-label="Jump to a service">
+            <a href="#service-support">IT support and networking <span aria-hidden="true">↓</span></a>
+            <a href="#service-software">Websites and automation <span aria-hidden="true">↓</span></a>
+            <a href="#service-data">Field data and analysis <span aria-hidden="true">↓</span></a>
+          </nav>
+          <div class="services-hero__actions"><a class="btn primary" href="#service-contact">Tell me what you need</a><a class="btn" href="projects.html">See my projects</a></div>
         </div>
         <ul class="services-hero__promise" aria-label="Service principles">
-          <li><span aria-hidden="true">1</span><span><strong>Defined scope</strong><br />The need, deliverable, and timeframe are clarified first.</span></li>
-          <li><span aria-hidden="true">2</span><span><strong>Verifiable work</strong><br />Implementation is checked against the agreed result.</span></li>
-          <li><span aria-hidden="true">3</span><span><strong>Practical handoff</strong><br />You receive the solution and clear next steps.</span></li>
+          <li><span aria-hidden="true">1</span><span><strong>We agree on the goal</strong><br />We decide what needs to work and by when.</span></li>
+          <li><span aria-hidden="true">2</span><span><strong>We test it together</strong><br />You try the task with me and we check the result.</span></li>
+          <li><span aria-hidden="true">3</span><span><strong>You know what to do next</strong><br />I explain what changed and leave instructions you can reuse.</span></li>
         </ul>
       </div>
     </section>
 
-    <section class="card reveal services-section" aria-labelledby="offers-title">
-      <div class="services-section__head"><div><p class="services-eyebrow">Choose the support you need</p><h2 id="offers-title">Three focused areas of service</h2></div><p>No subscription is required. Each request is assessed according to its scope, access requirements, and realistic timeframe.</p></div>
+    <section id="offers" class="card reveal services-section" aria-labelledby="offers-title">
+      <div class="services-section__head"><h2 id="offers-title">Services and examples</h2><p>You don’t need a subscription. These examples show how I approach each kind of request.</p></div>
       <div class="service-offers">
-        <article class="service-offer service-offer--support"><figure class="service-offer__media"><img src="assets/images/services/it-systems-support.webp" alt="Illustrative close-up of a technician working inside a laptop" width="1200" height="760" loading="lazy" decoding="async" /><figcaption>Service illustration</figcaption></figure><span class="service-offer__index">01 / IT SYSTEMS</span><h3>IT Systems Support</h3><p>For individuals and small teams that need help restoring or preparing everyday technology.</p><h4>Typical requests</h4><ul><li>Windows and application troubleshooting</li><li>Workstation and user setup</li><li>Printer, peripheral, and connectivity checks</li><li>Clear documentation and handoff</li></ul><a class="service-offer__evidence" href="project-it-support-case-study.html">View related evidence &rarr;</a></article>
-        <article class="service-offer service-offer--software"><figure class="service-offer__media"><img src="assets/images/services/web-automation.webp" alt="Illustrative view of a developer working with code on a laptop" width="1200" height="760" loading="lazy" decoding="async" /><figcaption>Service illustration</figcaption></figure><span class="service-offer__index">02 / WEB &amp; AUTOMATION</span><h3>Professional Websites &amp; Focused Automation</h3><p>For professionals and organizations that need a credible presentation website or a small workflow improvement.</p><h4>Typical requests</h4><ul><li>Responsive presentation websites</li><li>Accessible and maintainable interfaces</li><li>Content and technical improvements</li><li>Small Python workflow automations</li></ul><a class="service-offer__evidence" href="project-portfolio-case-study.html">View related evidence &rarr;</a></article>
-        <article class="service-offer service-offer--data"><figure class="service-offer__media"><img src="assets/images/services/data-reporting.webp" alt="Illustrative professional workspace with an analytics dashboard on a laptop" width="1200" height="760" loading="lazy" decoding="async" /><figcaption>Service illustration</figcaption></figure><span class="service-offer__index">03 / DATA</span><h3>Data Cleaning, Reporting &amp; Field Tools</h3><p>For teams that need information organized, validated, and presented in a more reliable form.</p><h4>Typical requests</h4><ul><li>Spreadsheet cleaning and organization</li><li>Validation rules and quality checks</li><li>Structured reports and simple dashboards</li><li>KoBoToolbox and ODK field support</li></ul><a class="service-offer__evidence" href="project-data-cleaning-case-study.html">View related evidence &rarr;</a></article>
+        <article id="service-support" class="service-offer service-offer--support" tabindex="-1">
+          <figure class="service-offer__media"><img src="assets/images/services/it-systems-support.webp" alt="Illustrative close-up of a technician working inside a laptop" width="1200" height="760" loading="lazy" decoding="async" /><figcaption>Service illustration</figcaption></figure>
+          <h3>IT support and networking</h3>
+          <p>If you can’t print, I’ll ask whether your colleagues can. That helps me decide whether to start with your computer or the shared printer.</p>
+          <ul>
+            <li>Windows and application setup</li>
+            <li>Printer and network troubleshooting</li>
+            <li>Written instructions for repeating the checks</li>
+          </ul>
+          <div class="service-offer__evidence">
+            <a href="project-it-support-case-study.html">How I troubleshoot a Windows PC <span aria-hidden="true">&rarr;</span></a>
+            <a href="project-network-printer-case-study.html">When a shared printer stops responding <span aria-hidden="true">&rarr;</span></a>
+          </div>
+        </article>
+        <article id="service-software" class="service-offer service-offer--software" tabindex="-1">
+          <figure class="service-offer__media"><img src="assets/images/services/web-automation.webp" alt="Illustrative view of a developer working with code on a laptop" width="1200" height="760" loading="lazy" decoding="async" /><figcaption>Service illustration</figcaption></figure>
+          <h3>Websites and automation</h3>
+          <p>I build websites in English and French. I also write scripts that turn recurring spreadsheet tasks into reports you can check.</p>
+          <ul>
+            <li>Websites you can use on a phone or with a keyboard</li>
+            <li>Automated reports with Python and SQL</li>
+            <li>Prompts for AI summaries and checks against the original figures</li>
+          </ul>
+          <div class="service-offer__evidence">
+            <a href="project-portfolio-case-study.html">How I built this bilingual site <span aria-hidden="true">&rarr;</span></a>
+            <a href="project-ai-data-quality-workflow.html#workflow">How I check an AI-assisted report <span aria-hidden="true">&rarr;</span></a>
+          </div>
+        </article>
+        <article id="service-data" class="service-offer service-offer--data" tabindex="-1">
+          <figure class="service-offer__media"><img src="assets/images/services/data-reporting.webp" alt="Illustrative professional workspace with an analytics dashboard on a laptop" width="1200" height="760" loading="lazy" decoding="async" /><figcaption>Service illustration</figcaption></figure>
+          <h3>Field data and analysis</h3>
+          <p>I help field teams prepare their tablets, check survey responses and turn the results into an Excel dashboard.</p>
+          <ul>
+            <li>Device setup for KoBoToolbox and ODK</li>
+            <li>Checks for duplicates and missing values</li>
+            <li>Excel reports and dashboards</li>
+          </ul>
+          <div class="service-offer__evidence">
+            <a href="project-data-cleaning-case-study.html">See how I clean data <span aria-hidden="true">&rarr;</span></a>
+            <a href="project-sales-dashboard.html">View the sales dashboard <span aria-hidden="true">&rarr;</span></a>
+          </div>
+        </article>
       </div>
     </section>
 
     <section class="card reveal services-section" aria-labelledby="process-title">
-      <div class="services-section__head"><div><p class="services-eyebrow">Working method</p><h2 id="process-title">A simple process from need to handoff</h2></div><p>The process stays proportionate to the request. Small tasks remain simple; larger work receives a more detailed scope.</p></div>
-      <div class="service-process"><article class="service-step"><h3>Understand</h3><p>Clarify the problem, users, context, constraints, and desired result.</p></article><article class="service-step"><h3>Define</h3><p>Agree on the deliverable, required access, timeframe, and evidence of completion.</p></article><article class="service-step"><h3>Implement</h3><p>Complete the work using an appropriate, maintainable approach and validate it.</p></article><article class="service-step"><h3>Handoff</h3><p>Provide the result, documentation where relevant, and practical next steps.</p></article></div>
+      <div class="services-section__head"><div><p class="services-eyebrow">How I work</p><h2 id="process-title">What happens after you contact me?</h2></div><p>For a printer problem, we might start with one question. For a monthly report, I’ll ask you to walk me through how you prepare it today.</p></div>
+      <div class="service-process"><article class="service-step"><h3>Start with the task</h3><p>Tell me what you’re trying to do and where you get stuck.</p></article><article class="service-step"><h3>Agree on the work</h3><p>We agree on what I’ll deliver, when you need it and what access I’ll need.</p></article><article class="service-step"><h3>Try it together</h3><p>Once I’ve made the changes, we try a real task, like printing a document or checking a total against the source file.</p></article><article class="service-step"><h3>Go over the steps</h3><p>I show you what changed and write down any steps you’ll need to repeat on your own.</p></article></div>
     </section>
 
     <section class="card reveal services-section" aria-labelledby="fit-title">
-      <div class="services-section__head"><div><p class="services-eyebrow">Clear expectations</p><h2 id="fit-title">A good engagement starts with the right fit</h2></div><p>Transparent boundaries protect your systems, information, time, and the quality of the result.</p></div>
-      <div class="service-boundary"><article><h3>Good fit</h3><ul><li>A specific problem or outcome can be described.</li><li>The necessary information and authorized access can be provided.</li><li>There is time to test, review, and confirm the result.</li><li>The request matches the services and evidence shown here.</li></ul></article><article><h3>Discuss first</h3><ul><li>Emergency or continuous 24/7 support requirements</li><li>Work involving sensitive information or regulated systems</li><li>Unauthorized access, surveillance, or security bypass requests</li><li>Large systems requiring a wider specialist team</li></ul></article></div>
+      <div class="services-section__head"><div><p class="services-eyebrow">Before we start</p><h2 id="fit-title">What I’ll need from you</h2></div><p>A short description is enough to start. Please leave passwords, private records and confidential files out of your first message.</p></div>
+      <div class="service-boundary"><article><h3>What helps me get started</h3><ul><li>An example of the task you need to complete</li><li>Who can authorize access if we need it</li><li>Someone who can test the result with me</li><li>Any deadline or limits I should know about</li></ul></article><article><h3>When to check with me first</h3><ul><li>If you need urgent or round-the-clock support, check my availability first.</li><li>If the work involves sensitive data, we’ll agree on how to protect it before sharing anything.</li><li>I only work with permission. I won’t bypass security controls or monitor someone without authorization.</li><li>For larger systems, we may need to involve other specialists.</li></ul></article></div>
     </section>
 
     <section id="service-contact" class="card reveal services-section service-contact" aria-labelledby="contact-title">
-      <div><p class="services-eyebrow">Start with the need</p><h2 id="contact-title">Tell me what you need to solve</h2><p>A short, clear description is enough for the first conversation. I will use it to determine whether the request fits and what information is needed next.</p></div>
-      <aside class="service-contact__prompt" aria-label="Information to include"><strong>Include these three points:</strong><ul><li>What is happening now?</li><li>What result do you need?</li><li>When do you need it?</li></ul><div class="service-contact__actions"><a class="btn primary" href="mailto:pacifiquefashaho04@gmail.com?subject=Technology%20service%20request">Send an email</a><a class="btn" href="portfolio.html#contact">Open Contact Form</a></div></aside>
+      <div><p class="services-eyebrow">Get in touch</p><h2 id="contact-title">What would you like to get done?</h2><p>For example, “Every month I copy figures from three spreadsheets into one report. Can you help me check the totals and automate that step before the next deadline?”</p></div>
+      <aside class="service-contact__prompt" aria-label="Information to include"><strong>Three details help me reply</strong><ul><li>What is happening now?</li><li>What result do you need?</li><li>When do you need it?</li></ul><div class="service-contact__actions"><a class="btn primary" href="mailto:pacifiquefashaho04@gmail.com?subject=Technology%20service%20request">Email me</a><a class="btn" href="portfolio.html#contact">Open the contact form</a></div></aside>
     </section>
   </main>
 
-  <footer class="site-footer"><div class="wrap"><div class="site-footer__lead"><div><a class="site-footer__brand" href="index.html" aria-label="Pacifique Fashaho homepage"><span class="dot" aria-hidden="true"></span><span><strong>Pacifique Fashaho</strong><small>Computer Science Professional</small></span></a><p class="site-footer__summary">Specializing in software engineering, IT systems, data analytics, and technical problem-solving through practical, evidence-led work.</p></div><div class="site-footer__actions" aria-label="Professional actions"><a class="btn primary" href="#service-contact">Discuss a service</a><a class="btn" href="Pacifique_Fashaho_CV.pdf" target="_blank" rel="noreferrer noopener">View Resume</a></div></div><div class="site-footer__links"><nav aria-labelledby="footer-portfolio-title"><h2 id="footer-portfolio-title">Portfolio</h2><ul><li><a href="index.html">About</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="projects.html">Projects</a></li><li><a href="services.html" aria-current="page">Services</a></li><li><a href="it-support-knowledge.html">Knowledge Guides</a></li><li><a href="certifications.html">Certifications</a></li></ul></nav><nav aria-labelledby="footer-professional-title"><h2 id="footer-professional-title">Professional</h2><ul><li><a href="mailto:pacifiquefashaho04@gmail.com">Email</a></li><li><a href="https://www.linkedin.com/in/pacifique-fashaho-8ab656388" target="_blank" rel="noreferrer noopener">LinkedIn <span aria-hidden="true">&nearr;</span></a></li><li><a href="https://github.com/PacifiqueFashaho" target="_blank" rel="noreferrer noopener">GitHub <span aria-hidden="true">&nearr;</span></a></li></ul></nav></div><div class="site-footer__bottom"><span>&copy; <span data-current-year>2026</span> Pacifique Fashaho</span><a href="privacy.html">Privacy &amp; Analytics</a><a class="site-footer__back" href="#main-content">Back to page start <span aria-hidden="true">&uarr;</span></a></div></div></footer>
+  <footer class="site-footer"><div class="wrap"><div class="site-footer__lead"><div><a class="site-footer__brand" href="index.html" aria-label="Pacifique Fashaho homepage"><span class="dot" aria-hidden="true"></span><span><strong>Pacifique Fashaho</strong><small>IT Professional</small></span></a><p class="site-footer__summary">Specializing in software engineering, IT systems, data analytics, and technical problem-solving through practical, evidence-led work.</p></div><div class="site-footer__actions" aria-label="Professional actions"><a class="btn primary" href="#service-contact">Discuss a service</a><a class="btn" href="Pacifique_Fashaho_CV.pdf" target="_blank" rel="noreferrer noopener">View Resume</a></div></div><div class="site-footer__links"><nav aria-labelledby="footer-portfolio-title"><h2 id="footer-portfolio-title">Portfolio</h2><ul><li><a href="index.html">About</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="projects.html">Projects</a></li><li><a href="services.html" aria-current="page">Services</a></li><li><a href="it-support-knowledge.html">Knowledge Guides</a></li><li><a href="certifications.html">Certifications</a></li></ul></nav><nav aria-labelledby="footer-professional-title"><h2 id="footer-professional-title">Professional</h2><ul><li><a href="mailto:pacifiquefashaho04@gmail.com">Email</a></li><li><a href="https://www.linkedin.com/in/pacifique-fashaho-8ab656388" target="_blank" rel="noreferrer noopener">LinkedIn <span aria-hidden="true">&nearr;</span></a></li><li><a href="https://github.com/PacifiqueFashaho" target="_blank" rel="noreferrer noopener">GitHub <span aria-hidden="true">&nearr;</span></a></li></ul></nav></div><div class="site-footer__bottom"><span>&copy; <span data-current-year>2026</span> Pacifique Fashaho</span><a href="privacy.html">Privacy &amp; Analytics</a><a class="site-footer__back" href="#main-content">Back to page start <span aria-hidden="true">&uarr;</span></a></div></div></footer>
   <script src="assets/js/conversion-analytics.js" defer></script>
   <script src="assets/js/main.js" defer></script>
 </body>

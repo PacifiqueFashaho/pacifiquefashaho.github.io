@@ -21,6 +21,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/css/style.css" />
   <link rel="stylesheet" href="assets/css/pages.css" />
+  <link rel="stylesheet" href="assets/css/resources.css" />
   <meta property="og:title" content="Printable IT Support Resources | Pacifique Fashaho" />
   <meta property="og:description" content="Accessible HTML checklists for documenting incidents, diagnostics, workstation handover, and escalation." />
   <meta property="og:image" content="https://pacifiquefashaho.me/assets/images/social/support-resources.png" />
@@ -109,7 +110,7 @@
     </div>
   </header>
 
-  <main id="main-content" class="wrap">
+  <main id="main-content" class="wrap support-resources">
     <section class="card reveal" aria-labelledby="resources-title">
       <div class="section-head">
         <div>
@@ -121,10 +122,15 @@
           </p>
         </div>
         <div class="btns">
-          <a class="btn primary" href="#incident-record">Start with Incident Intake</a>
           <a class="btn" href="projects.html">← Back to Projects</a>
         </div>
       </div>
+      <nav id="resource-menu" aria-label="Choose a template">
+        <a href="#incident-record">Incident record</a>
+        <a href="#network-printer-checklist">Network and printer</a>
+        <a href="#workstation-handover-checklist">Workstation handover</a>
+        <a href="#escalation-note">Escalation note</a>
+      </nav>
       <p class="small">
         Privacy note: use these templates only with authorized information. Do not place passwords,
         private customer records, confidential network details, or unnecessary personal data in a support record.
@@ -151,6 +157,7 @@
         <div><span class="project-label">Outcome</span><p>Resolved, workaround, monitoring, escalated, or awaiting authorization.</p></div>
       </div>
       <p class="small"><a href="suspicious-tech-support-pop-up.html">Use the suspicious tech-support contact guide when a pop-up, caller, or message requests remote access, credentials, a security code, or payment.</a></p>
+      <a class="resource-return" href="#resource-menu">↑ Back to templates</a>
     </section>
 
     <section class="card reveal" id="network-printer-checklist" style="margin-top:16px;" aria-labelledby="network-printer-title">
@@ -162,6 +169,7 @@
         <article class="skill-card"><h3>Validation and record</h3><ul><li>Test page completed</li><li>Safe user document completed</li><li>User confirmed the original task</li><li>Actions, outcome, and escalation recorded</li></ul></article>
       </div>
       <p class="small"><a href="windows-wifi-no-internet-safe-checks.html">Start with safe user-level checks when Wi-Fi is connected but internet access fails.</a> <a href="project-network-printer-case-study.html">Continue to the complete technician network and shared-printer workflow.</a></p>
+      <a class="resource-return" href="#resource-menu">↑ Back to templates</a>
     </section>
 
     <section class="card reveal" id="workstation-handover-checklist" style="margin-top:16px;" aria-labelledby="workstation-title">
@@ -173,6 +181,7 @@
         <article class="skill-card"><h3>Handover</h3><ul><li>User repeated essential workflow</li><li>Safe-use and support steps explained</li><li>Exceptions and recommendations recorded</li><li>Escalation ownership assigned</li></ul></article>
       </div>
       <p class="small"><a href="project-workstation-user-setup.html">Read the complete workstation and user setup checklist.</a></p>
+      <a class="resource-return" href="#resource-menu">↑ Back to templates</a>
     </section>
 
     <section class="card reveal" id="escalation-note" style="margin-top:16px;" aria-labelledby="escalation-title">
@@ -185,6 +194,7 @@
         <div><span class="project-label">Current state</span><p>State whether service is unavailable, partially available, stable with a workaround, or awaiting action.</p></div>
         <div><span class="project-label">Requested next action</span><p>Identify the decision, access, specialist, replacement, or follow-up required.</p></div>
       </div>
+      <a class="resource-return" href="#resource-menu">↑ Back to templates</a>
     </section>
 
     <section class="card reveal" style="margin-top:16px;" aria-labelledby="next-title">
@@ -199,7 +209,7 @@
     </section>
   </main>
   <footer class="site-footer"><div class="wrap">
-    <div class="site-footer__lead"><div><a class="site-footer__brand" href="index.html" aria-label="Pacifique Fashaho homepage"><span class="dot" aria-hidden="true"></span><span><strong>Pacifique Fashaho</strong><small>Computer Science Professional</small></span></a><p class="site-footer__summary">Specializing in software engineering, IT systems, data analytics, and technical problem-solving through practical, evidence-led work.</p></div><div class="site-footer__actions" aria-label="Recruiter actions"><a class="btn primary" href="portfolio.html#contact">Contact Pacifique</a><a class="btn" href="Pacifique_Fashaho_CV.pdf" target="_blank" rel="noreferrer noopener">View Resume</a></div></div>
+    <div class="site-footer__lead"><div><a class="site-footer__brand" href="index.html" aria-label="Pacifique Fashaho homepage"><span class="dot" aria-hidden="true"></span><span><strong>Pacifique Fashaho</strong><small>IT Professional</small></span></a><p class="site-footer__summary">Specializing in software engineering, IT systems, data analytics, and technical problem-solving through practical, evidence-led work.</p></div><div class="site-footer__actions" aria-label="Recruiter actions"><a class="btn primary" href="portfolio.html#contact">Contact Pacifique</a><a class="btn" href="Pacifique_Fashaho_CV.pdf" target="_blank" rel="noreferrer noopener">View Resume</a></div></div>
     <div class="site-footer__links"><nav aria-labelledby="footer-portfolio-title"><h2 id="footer-portfolio-title">Portfolio</h2><ul><li><a href="index.html">About</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="projects.html">Projects</a></li><li><a href="it-support-knowledge.html">Knowledge Guides</a></li><li><a href="certifications.html">Certifications</a></li><li><a href="portfolio.html#experience">Experience</a></li></ul></nav><nav aria-labelledby="footer-professional-title"><h2 id="footer-professional-title">Professional</h2><ul><li><a href="mailto:pacifiquefashaho04@gmail.com">Email</a></li><li><a href="https://www.linkedin.com/in/pacifique-fashaho-8ab656388" target="_blank" rel="noreferrer noopener">LinkedIn <span aria-hidden="true">&nearr;</span></a></li><li><a href="https://github.com/PacifiqueFashaho" target="_blank" rel="noreferrer noopener">GitHub <span aria-hidden="true">&nearr;</span></a></li></ul></nav></div>
     <div class="site-footer__bottom"><span>&copy; <span data-current-year>2026</span> Pacifique Fashaho</span><a class="site-footer__back" href="#main-content">Back to page start <span aria-hidden="true">&uarr;</span></a></div>
   </div></footer>
